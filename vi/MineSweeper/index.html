@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dò Mìn – game logic miễn phí, chơi offline trên Android</title>
+  <meta name="description" content="Game dò mìn cổ điển, miễn phí, offline. Có thử thách mỗi ngày. Miễn phí trên Android, chơi được offline, không cần tài khoản." />
+  <link rel="canonical" href="https://jooostt.github.io/vi/MineSweeper/" />
+  <link rel="alternate" hreflang="en" href="https://jooostt.github.io/MineSweeper/" />
+  <link rel="alternate" hreflang="nl" href="https://jooostt.github.io/nl/MineSweeper/" />
+  <link rel="alternate" hreflang="de" href="https://jooostt.github.io/de/MineSweeper/" />
+  <link rel="alternate" hreflang="es" href="https://jooostt.github.io/es/MineSweeper/" />
+  <link rel="alternate" hreflang="fr" href="https://jooostt.github.io/fr/MineSweeper/" />
+  <link rel="alternate" hreflang="pt" href="https://jooostt.github.io/pt/MineSweeper/" />
+  <link rel="alternate" hreflang="it" href="https://jooostt.github.io/it/MineSweeper/" />
+  <link rel="alternate" hreflang="tr" href="https://jooostt.github.io/tr/MineSweeper/" />
+  <link rel="alternate" hreflang="pl" href="https://jooostt.github.io/pl/MineSweeper/" />
+  <link rel="alternate" hreflang="ro" href="https://jooostt.github.io/ro/MineSweeper/" />
+  <link rel="alternate" hreflang="ru" href="https://jooostt.github.io/ru/MineSweeper/" />
+  <link rel="alternate" hreflang="ca" href="https://jooostt.github.io/ca/MineSweeper/" />
+  <link rel="alternate" hreflang="hr" href="https://jooostt.github.io/hr/MineSweeper/" />
+  <link rel="alternate" hreflang="cs" href="https://jooostt.github.io/cs/MineSweeper/" />
+  <link rel="alternate" hreflang="da" href="https://jooostt.github.io/da/MineSweeper/" />
+  <link rel="alternate" hreflang="fi" href="https://jooostt.github.io/fi/MineSweeper/" />
+  <link rel="alternate" hreflang="nb" href="https://jooostt.github.io/nb/MineSweeper/" />
+  <link rel="alternate" hreflang="sv" href="https://jooostt.github.io/sv/MineSweeper/" />
+  <link rel="alternate" hreflang="id" href="https://jooostt.github.io/id/MineSweeper/" />
+  <link rel="alternate" hreflang="uk" href="https://jooostt.github.io/uk/MineSweeper/" />
+  <link rel="alternate" hreflang="sk" href="https://jooostt.github.io/sk/MineSweeper/" />
+  <link rel="alternate" hreflang="bg" href="https://jooostt.github.io/bg/MineSweeper/" />
+  <link rel="alternate" hreflang="bs" href="https://jooostt.github.io/bs/MineSweeper/" />
+  <link rel="alternate" hreflang="af" href="https://jooostt.github.io/af/MineSweeper/" />
+  <link rel="alternate" hreflang="el" href="https://jooostt.github.io/el/MineSweeper/" />
+  <link rel="alternate" hreflang="et" href="https://jooostt.github.io/et/MineSweeper/" />
+  <link rel="alternate" hreflang="hu" href="https://jooostt.github.io/hu/MineSweeper/" />
+  <link rel="alternate" hreflang="lt" href="https://jooostt.github.io/lt/MineSweeper/" />
+  <link rel="alternate" hreflang="lv" href="https://jooostt.github.io/lv/MineSweeper/" />
+  <link rel="alternate" hreflang="mk" href="https://jooostt.github.io/mk/MineSweeper/" />
+  <link rel="alternate" hreflang="sl" href="https://jooostt.github.io/sl/MineSweeper/" />
+  <link rel="alternate" hreflang="sq" href="https://jooostt.github.io/sq/MineSweeper/" />
+  <link rel="alternate" hreflang="sr" href="https://jooostt.github.io/sr/MineSweeper/" />
+  <link rel="alternate" hreflang="vi" href="https://jooostt.github.io/vi/MineSweeper/" />
+  <link rel="alternate" hreflang="ms" href="https://jooostt.github.io/ms/MineSweeper/" />
+  <link rel="alternate" hreflang="fil" href="https://jooostt.github.io/fil/MineSweeper/" />
+  <link rel="alternate" hreflang="x-default" href="https://jooostt.github.io/MineSweeper/" />
+  <meta name="author" content="Joost Muijsenberg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joost Muijsenberg" />
+  <meta property="og:title" content="Dò Mìn – game logic miễn phí, chơi offline trên Android" />
+  <meta property="og:description" content="Game dò mìn cổ điển, miễn phí, offline. Có thử thách mỗi ngày. Miễn phí trên Android, chơi được offline, không cần tài khoản." />
+  <meta property="og:url" content="https://jooostt.github.io/vi/MineSweeper/" />
+  <meta property="og:image" content="https://jooostt.github.io/assets/apps/MineSweeper/vi/og.jpg" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dò Mìn – game logic miễn phí, chơi offline trên Android" />
+  <meta name="twitter:description" content="Game dò mìn cổ điển, miễn phí, offline. Có thử thách mỗi ngày. Miễn phí trên Android, chơi được offline, không cần tài khoản." />
+  <meta name="twitter:image" content="https://jooostt.github.io/assets/apps/MineSweeper/vi/og.jpg" />
+  <meta name="theme-color" content="#3557e8" />
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Dò Mìn - Minesweeper Cổ Điển",
+  "alternateName": "Dò Mìn",
+  "description": "Game dò mìn cổ điển, miễn phí, offline. Có thử thách mỗi ngày.",
+  "url": "https://jooostt.github.io/vi/MineSweeper/",
+  "image": "https://jooostt.github.io/assets/apps/MineSweeper/vi/og.jpg",
+  "screenshot": [
+    "https://jooostt.github.io/assets/apps/MineSweeper/vi/shot-1.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/vi/shot-2.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/vi/shot-3.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/vi/shot-4.webp"
+  ],
+  "inLanguage": "vi",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Joost Muijsenberg",
+    "url": "https://jooostt.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "installUrl": [
+    "https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper",
+    "https://www.amazon.com/dp/B0HPPX8NZK"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Game",
+      "item": "https://jooostt.github.io/vi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dò Mìn",
+      "item": "https://jooostt.github.io/vi/MineSweeper/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Dò Mìn có miễn phí không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Dò Mìn miễn phí để tải và chơi. Ứng dụng có hiển thị quảng cáo, bạn có thể gỡ bằng một lần mua tùy chọn trong ứng dụng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dò Mìn có chơi offline được không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Dò Mìn chạy không cần kết nối internet, nên bạn có thể chơi trên máy bay, trên tàu hay bất cứ đâu không có Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có cần tài khoản để chơi Dò Mìn không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Không cần đăng ký hay đăng nhập: mở ứng dụng và chơi ngay. Ván chơi và cài đặt của bạn được lưu ngay trên thiết bị của bạn."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Chơi Dò Mìn như thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mỗi bãi mìn đều được tạo mới và lần chạm đầu tiên của bạn luôn an toàn. Chạm để mở một ô, nhấn giữ để cắm cờ. Chạm phải mìn sẽ mất một mạng; mất ba mạng là kết thúc ván chơi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mỗi ngày có thử thách mới không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mỗi ngày một bãi mìn riêng. Nhận huy chương từ 1 đến 5 sao và xây dựng chuỗi ngày liên tiếp: 3, 7, 30 hay thậm chí 100 ngày!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có thể tải Dò Mìn ở đâu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dò Mìn có trên Google Play cho điện thoại và máy tính bảng Android. Hãy dùng nút ở đầu trang này."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="app-page has-sticky" style="--app: #6fb33a">
+  <div class="container">
+    <div class="topbar">
+      <nav class="crumbs"><a href="../../vi/">Game</a> &nbsp;/&nbsp; Dò Mìn</nav>
+      <nav class="lang-switch" aria-label="Ngôn ngữ"><a href="../../MineSweeper/" hreflang="en" lang="en">English</a> · <a href="../../nl/MineSweeper/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/MineSweeper/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/MineSweeper/" hreflang="es" lang="es">Español</a> · <a href="../../fr/MineSweeper/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/MineSweeper/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/MineSweeper/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/MineSweeper/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/MineSweeper/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/MineSweeper/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/MineSweeper/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/MineSweeper/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/MineSweeper/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/MineSweeper/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/MineSweeper/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/MineSweeper/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/MineSweeper/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/MineSweeper/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/MineSweeper/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/MineSweeper/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/MineSweeper/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/MineSweeper/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/MineSweeper/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/MineSweeper/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/MineSweeper/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/MineSweeper/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/MineSweeper/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/MineSweeper/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/MineSweeper/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/MineSweeper/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/MineSweeper/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/MineSweeper/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/MineSweeper/" hreflang="sr" lang="sr">Српски</a> · <strong>Tiếng Việt</strong> · <a href="../../ms/MineSweeper/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/MineSweeper/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </div>
+
+    <header class="hero">
+      <img class="hero-icon" src="../../assets/apps/MineSweeper/icon.png" width="96" height="96" alt="Biểu tượng ứng dụng Dò Mìn" />
+      <div class="hero-text">
+        <h1>Dò Mìn</h1>
+        <p class="lead">Game dò mìn cổ điển, miễn phí, offline. Có thử thách mỗi ngày.</p>
+      </div>
+    </header>
+
+    <div class="cta">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper&amp;hl=vi&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3DMineSweeper-vi" rel="noopener" target="_blank">
+        <img src="../../assets/google-play-badge.png" width="168" height="50" alt="Tải Dò Mìn - Minesweeper Cổ Điển trên Google Play" />
+      </a>
+      <a class="store-badge amazon-badge" href="https://www.amazon.com/dp/B0HPPX8NZK" rel="noopener" target="_blank">
+        <img src="../../assets/amazon-appstore-badge.svg" width="150" height="40" alt="Dò Mìn - Minesweeper Cổ Điển – Amazon Appstore" />
+      </a>
+    </div>
+
+    <main>
+      <div class="shots" data-close="Đóng" data-prev="Trước" data-next="Sau">
+        <a class="shot" href="../../assets/apps/MineSweeper/vi/shot-1-lg.webp" aria-label="Phóng to ảnh chụp màn hình">
+          <img src="../../assets/apps/MineSweeper/vi/shot-1.webp" width="340" height="604" alt="Dò Mìn – menu chính" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/vi/shot-2-lg.webp" aria-label="Phóng to ảnh chụp màn hình">
+          <img src="../../assets/apps/MineSweeper/vi/shot-2.webp" width="340" height="604" alt="Dò Mìn – đang chơi" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/vi/shot-3-lg.webp" aria-label="Phóng to ảnh chụp màn hình">
+          <img src="../../assets/apps/MineSweeper/vi/shot-3.webp" width="340" height="604" alt="Dò Mìn – câu đố hằng ngày" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/vi/shot-4-lg.webp" aria-label="Phóng to ảnh chụp màn hình">
+          <img src="../../assets/apps/MineSweeper/vi/shot-4.webp" width="340" height="604" alt="Dò Mìn – cửa hàng giao diện" loading="lazy" decoding="async" />
+        </a>
+      </div>
+
+      <h2>Giới thiệu Dò Mìn</h2>
+      <p>Chơi Dò Mìn (Minesweeper) bản cổ điển: mở hết mọi ô an toàn mà không chạm phải mìn. Các con số cho biết có bao nhiêu quả mìn ẩn trong những ô xung quanh. Một trò chơi logic kinh điển với vô tận bãi mìn và thử thách mỗi ngày, hoàn toàn offline.</p>
+
+      <div class="features">
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">💣</span>Cách chơi</h3>
+        <p>Mỗi bãi mìn đều được tạo mới và lần chạm đầu tiên của bạn luôn an toàn. Chạm để mở một ô, nhấn giữ để cắm cờ. Chạm phải mìn sẽ mất một mạng; mất ba mạng là kết thúc ván chơi.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🎯</span>Bốn mức độ khó</h3>
+        <ul>
+          <li>Dễ: bàn nhỏ, ít mìn, rất hợp cho giờ nghỉ ngắn</li>
+          <li>Trung bình: dò mìn cổ điển</li>
+          <li>Khó: bàn lớn hơn, nhiều mìn hơn</li>
+          <li>Chuyên gia: dành cho thợ dò mìn thực thụ</li>
+        </ul>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🗺️</span>Chế độ phiêu lưu</h3>
+        <p>Chinh phục hàng trăm màn chơi có đánh số, càng lúc càng khó. Du hành qua những thế giới đầy màu sắc, nhận huy chương ở mỗi màn và lấy phần thưởng cột mốc trên đường đi.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">📅</span>Thử thách hàng ngày</h3>
+        <p>Mỗi ngày một bãi mìn riêng. Nhận huy chương từ 1 đến 5 sao và xây dựng chuỗi ngày liên tiếp: 3, 7, 30 hay thậm chí 100 ngày!</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🪙</span>Xu và giao diện</h3>
+        <p>Nhận xu sau mỗi ván hoàn thành và dùng chúng để mua trợ giúp hoặc đổi giao diện mới: Đồng cỏ, Đêm, Cổ điển, Sa mạc, Đại dương, Rằn ri, Neon, Đá cẩm thạch, Mùa xuân, Mùa hè, Giáng sinh và Halloween. Chỉ thay đổi giao diện, không có kiểu trả tiền để thắng.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🏅</span>Và nhiều hơn nữa</h3>
+        <ul>
+          <li>Trợ giúp bằng xu</li>
+          <li>Máy quét mìn tự động cắm cờ ba quả mìn cho bạn</li>
+          <li>23 thành tích, từ bàn chơi đầu tiên đến chuỗi một trăm ngày</li>
+          <li>Thống kê chi tiết: thời gian nhanh nhất, ván không lỗi và nhiều hơn nữa</li>
+          <li>Chế độ Zen: không giới hạn mạng, chỉ dò mìn thư thả</li>
+          <li>Âm thanh và phản hồi rung (có thể tắt trong phần cài đặt)</li>
+          <li>Có sẵn bằng nhiều ngôn ngữ</li>
+        </ul>
+      </section>
+      </div>
+
+      <p class="note">Chơi miễn phí. Ứng dụng có hiển thị quảng cáo, bạn có thể gỡ bằng một lần mua tùy chọn; không cần tài khoản.</p>
+
+      <h2>Câu hỏi thường gặp</h2>
+      <div class="faq">
+        <details>
+          <summary>Dò Mìn có miễn phí không?</summary>
+          <p>Có. Dò Mìn miễn phí để tải và chơi. Ứng dụng có hiển thị quảng cáo, bạn có thể gỡ bằng một lần mua tùy chọn trong ứng dụng.</p>
+        </details>
+        <details>
+          <summary>Dò Mìn có chơi offline được không?</summary>
+          <p>Có. Dò Mìn chạy không cần kết nối internet, nên bạn có thể chơi trên máy bay, trên tàu hay bất cứ đâu không có Wi-Fi.</p>
+        </details>
+        <details>
+          <summary>Tôi có cần tài khoản để chơi Dò Mìn không?</summary>
+          <p>Không. Không cần đăng ký hay đăng nhập: mở ứng dụng và chơi ngay. Ván chơi và cài đặt của bạn được lưu ngay trên thiết bị của bạn.</p>
+        </details>
+        <details>
+          <summary>Chơi Dò Mìn như thế nào?</summary>
+          <p>Mỗi bãi mìn đều được tạo mới và lần chạm đầu tiên của bạn luôn an toàn. Chạm để mở một ô, nhấn giữ để cắm cờ. Chạm phải mìn sẽ mất một mạng; mất ba mạng là kết thúc ván chơi.</p>
+        </details>
+        <details>
+          <summary>Mỗi ngày có thử thách mới không?</summary>
+          <p>Mỗi ngày một bãi mìn riêng. Nhận huy chương từ 1 đến 5 sao và xây dựng chuỗi ngày liên tiếp: 3, 7, 30 hay thậm chí 100 ngày!</p>
+        </details>
+        <details>
+          <summary>Tôi có thể tải Dò Mìn ở đâu?</summary>
+          <p>Dò Mìn có trên Google Play cho điện thoại và máy tính bảng Android. Hãy dùng nút ở đầu trang này.</p>
+        </details>
+      </div>
+
+      <h2>Những game khác có thể bạn sẽ thích</h2>
+      <div class="card-grid">
+        <a class="card" href="../../vi/sudoku/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/sudoku/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Sudoku Offline</h3>
+          <p>Chơi Sudoku offline, không cần wifi. Câu đố mới mỗi ngày, từ dễ đến khó.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../vi/nonogram/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/nonogram/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Nonogram</h3>
+          <p>Nonogram, câu đố tô ô vuông tạo hình. Một bức tranh mới mỗi ngày, chơi offline.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../vi/blockpuzzle/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/blockpuzzle/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Block Puzzle</h3>
+          <p>Game xếp khối cổ điển miễn phí, có chế độ zen. Câu đố mới mỗi ngày.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+      </div>
+
+      <h2>Pháp lý</h2>
+      <p>Dưới đây là các tài liệu pháp lý áp dụng cho Dò Mìn.</p>
+
+      <div class="doc-links">
+        <a href="../../MineSweeper/privacy.html">Chính sách quyền riêng tư (bằng tiếng Anh)</a>
+        <a href="../../MineSweeper/terms.html">Điều khoản dịch vụ (bằng tiếng Anh)</a>
+      </div>
+
+      <h2>Liên hệ</h2>
+      <p>Có câu hỏi, góp ý hay yêu cầu về quyền riêng tư? Hãy liên hệ <a href="mailto:joostmuijsenberg.dev@gmail.com">joostmuijsenberg.dev@gmail.com</a>.</p>
+    </main>
+
+    <footer class="site">
+      <p>&copy; <span id="year">2026</span> Joost Muijsenberg. Một dự án sở thích, làm trong thời gian rảnh. <a href="../../vi/">Tất cả game</a></p>
+      <nav class="lang-switch" aria-label="Ngôn ngữ"><a href="../../MineSweeper/" hreflang="en" lang="en">English</a> · <a href="../../nl/MineSweeper/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/MineSweeper/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/MineSweeper/" hreflang="es" lang="es">Español</a> · <a href="../../fr/MineSweeper/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/MineSweeper/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/MineSweeper/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/MineSweeper/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/MineSweeper/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/MineSweeper/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/MineSweeper/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/MineSweeper/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/MineSweeper/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/MineSweeper/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/MineSweeper/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/MineSweeper/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/MineSweeper/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/MineSweeper/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/MineSweeper/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/MineSweeper/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/MineSweeper/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/MineSweeper/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/MineSweeper/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/MineSweeper/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/MineSweeper/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/MineSweeper/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/MineSweeper/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/MineSweeper/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/MineSweeper/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/MineSweeper/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/MineSweeper/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/MineSweeper/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/MineSweeper/" hreflang="sr" lang="sr">Српски</a> · <strong>Tiếng Việt</strong> · <a href="../../ms/MineSweeper/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/MineSweeper/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </footer>
+  </div>
+  <div class="sticky-cta">
+    <img src="../../assets/apps/MineSweeper/icon.png" width="40" height="40" alt="" />
+    <div class="sticky-text"><strong>Dò Mìn</strong><span>Miễn phí trên Google Play</span></div>
+    <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper&amp;hl=vi&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3DMineSweeper-vi-sticky" rel="noopener" target="_blank">Cài đặt</a>
+  </div>
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>

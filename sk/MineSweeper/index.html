@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hľadač mín – logická hra zadarma a offline pre Android</title>
+  <meta name="description" content="Klasický minesweeper offline. Retro hra s mínami a dennou výzvou. Zadarma pre Android, funguje offline, bez účtu." />
+  <link rel="canonical" href="https://jooostt.github.io/sk/MineSweeper/" />
+  <link rel="alternate" hreflang="en" href="https://jooostt.github.io/MineSweeper/" />
+  <link rel="alternate" hreflang="nl" href="https://jooostt.github.io/nl/MineSweeper/" />
+  <link rel="alternate" hreflang="de" href="https://jooostt.github.io/de/MineSweeper/" />
+  <link rel="alternate" hreflang="es" href="https://jooostt.github.io/es/MineSweeper/" />
+  <link rel="alternate" hreflang="fr" href="https://jooostt.github.io/fr/MineSweeper/" />
+  <link rel="alternate" hreflang="pt" href="https://jooostt.github.io/pt/MineSweeper/" />
+  <link rel="alternate" hreflang="it" href="https://jooostt.github.io/it/MineSweeper/" />
+  <link rel="alternate" hreflang="tr" href="https://jooostt.github.io/tr/MineSweeper/" />
+  <link rel="alternate" hreflang="pl" href="https://jooostt.github.io/pl/MineSweeper/" />
+  <link rel="alternate" hreflang="ro" href="https://jooostt.github.io/ro/MineSweeper/" />
+  <link rel="alternate" hreflang="ru" href="https://jooostt.github.io/ru/MineSweeper/" />
+  <link rel="alternate" hreflang="ca" href="https://jooostt.github.io/ca/MineSweeper/" />
+  <link rel="alternate" hreflang="hr" href="https://jooostt.github.io/hr/MineSweeper/" />
+  <link rel="alternate" hreflang="cs" href="https://jooostt.github.io/cs/MineSweeper/" />
+  <link rel="alternate" hreflang="da" href="https://jooostt.github.io/da/MineSweeper/" />
+  <link rel="alternate" hreflang="fi" href="https://jooostt.github.io/fi/MineSweeper/" />
+  <link rel="alternate" hreflang="nb" href="https://jooostt.github.io/nb/MineSweeper/" />
+  <link rel="alternate" hreflang="sv" href="https://jooostt.github.io/sv/MineSweeper/" />
+  <link rel="alternate" hreflang="id" href="https://jooostt.github.io/id/MineSweeper/" />
+  <link rel="alternate" hreflang="uk" href="https://jooostt.github.io/uk/MineSweeper/" />
+  <link rel="alternate" hreflang="sk" href="https://jooostt.github.io/sk/MineSweeper/" />
+  <link rel="alternate" hreflang="bg" href="https://jooostt.github.io/bg/MineSweeper/" />
+  <link rel="alternate" hreflang="bs" href="https://jooostt.github.io/bs/MineSweeper/" />
+  <link rel="alternate" hreflang="af" href="https://jooostt.github.io/af/MineSweeper/" />
+  <link rel="alternate" hreflang="el" href="https://jooostt.github.io/el/MineSweeper/" />
+  <link rel="alternate" hreflang="et" href="https://jooostt.github.io/et/MineSweeper/" />
+  <link rel="alternate" hreflang="hu" href="https://jooostt.github.io/hu/MineSweeper/" />
+  <link rel="alternate" hreflang="lt" href="https://jooostt.github.io/lt/MineSweeper/" />
+  <link rel="alternate" hreflang="lv" href="https://jooostt.github.io/lv/MineSweeper/" />
+  <link rel="alternate" hreflang="mk" href="https://jooostt.github.io/mk/MineSweeper/" />
+  <link rel="alternate" hreflang="sl" href="https://jooostt.github.io/sl/MineSweeper/" />
+  <link rel="alternate" hreflang="sq" href="https://jooostt.github.io/sq/MineSweeper/" />
+  <link rel="alternate" hreflang="sr" href="https://jooostt.github.io/sr/MineSweeper/" />
+  <link rel="alternate" hreflang="vi" href="https://jooostt.github.io/vi/MineSweeper/" />
+  <link rel="alternate" hreflang="ms" href="https://jooostt.github.io/ms/MineSweeper/" />
+  <link rel="alternate" hreflang="fil" href="https://jooostt.github.io/fil/MineSweeper/" />
+  <link rel="alternate" hreflang="x-default" href="https://jooostt.github.io/MineSweeper/" />
+  <meta name="author" content="Joost Muijsenberg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joost Muijsenberg" />
+  <meta property="og:title" content="Hľadač mín – logická hra zadarma a offline pre Android" />
+  <meta property="og:description" content="Klasický minesweeper offline. Retro hra s mínami a dennou výzvou. Zadarma pre Android, funguje offline, bez účtu." />
+  <meta property="og:url" content="https://jooostt.github.io/sk/MineSweeper/" />
+  <meta property="og:image" content="https://jooostt.github.io/assets/apps/MineSweeper/sk/og.jpg" />
+  <meta property="og:locale" content="sk_SK" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hľadač mín – logická hra zadarma a offline pre Android" />
+  <meta name="twitter:description" content="Klasický minesweeper offline. Retro hra s mínami a dennou výzvou. Zadarma pre Android, funguje offline, bez účtu." />
+  <meta name="twitter:image" content="https://jooostt.github.io/assets/apps/MineSweeper/sk/og.jpg" />
+  <meta name="theme-color" content="#3557e8" />
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Hľadač mín - Minesweeper",
+  "alternateName": "Hľadač mín",
+  "description": "Klasický minesweeper offline. Retro hra s mínami a dennou výzvou.",
+  "url": "https://jooostt.github.io/sk/MineSweeper/",
+  "image": "https://jooostt.github.io/assets/apps/MineSweeper/sk/og.jpg",
+  "screenshot": [
+    "https://jooostt.github.io/assets/apps/MineSweeper/sk/shot-1.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/sk/shot-2.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/sk/shot-3.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/sk/shot-4.webp"
+  ],
+  "inLanguage": "sk",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Joost Muijsenberg",
+    "url": "https://jooostt.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "installUrl": [
+    "https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper",
+    "https://www.amazon.com/dp/B0HPPX8NZK"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hry",
+      "item": "https://jooostt.github.io/sk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Hľadač mín",
+      "item": "https://jooostt.github.io/sk/MineSweeper/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je Hľadač mín zadarma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Áno. Hľadač mín si môžeš zadarma stiahnuť a hrať. Aplikácia zobrazuje reklamy, ktoré môžeš odstrániť jedným voliteľným nákupom v aplikácii."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funguje Hľadač mín offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Áno. Hľadač mín funguje bez pripojenia na internet, takže môžeš hrať v lietadle, vo vlaku alebo kdekoľvek, kde nie je Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Potrebujem na hranie Hľadač mín účet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Žiadna registrácia ani prihlásenie: otvor aplikáciu a hraj. Tvoje hry a nastavenia zostávajú na tvojom zariadení."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ako sa hrá Hľadač mín?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Každé mínové pole sa generuje nanovo a tvoj prvý ťuk je vždy bezpečný. Ťuknutím otvoríš políčko, dlhým stlačením položíš vlajku. Narazil si na mínu? Stojí ťa to život; tri míny ukončia hru."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je každý deň nová výzva?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Každý deň jedno jedinečné mínové pole. Získaj medailu od 1 do 5 hviezdičiek a buduj si sériu: 3, 7, 30 alebo dokonca 100 dní po sebe!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kde si môžem stiahnuť Hľadač mín?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hľadač mín je k dispozícii pre telefóny a tablety s Androidom na Google Play. Použi tlačidlo v hornej časti tejto stránky."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="app-page has-sticky" style="--app: #6fb33a">
+  <div class="container">
+    <div class="topbar">
+      <nav class="crumbs"><a href="../../sk/">Hry</a> &nbsp;/&nbsp; Hľadač mín</nav>
+      <nav class="lang-switch" aria-label="Jazyk"><a href="../../MineSweeper/" hreflang="en" lang="en">English</a> · <a href="../../nl/MineSweeper/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/MineSweeper/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/MineSweeper/" hreflang="es" lang="es">Español</a> · <a href="../../fr/MineSweeper/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/MineSweeper/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/MineSweeper/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/MineSweeper/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/MineSweeper/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/MineSweeper/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/MineSweeper/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/MineSweeper/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/MineSweeper/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/MineSweeper/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/MineSweeper/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/MineSweeper/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/MineSweeper/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/MineSweeper/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/MineSweeper/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/MineSweeper/" hreflang="uk" lang="uk">Українська</a> · <strong>Slovenčina</strong> · <a href="../../bg/MineSweeper/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/MineSweeper/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/MineSweeper/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/MineSweeper/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/MineSweeper/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/MineSweeper/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/MineSweeper/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/MineSweeper/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/MineSweeper/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/MineSweeper/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/MineSweeper/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/MineSweeper/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/MineSweeper/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/MineSweeper/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/MineSweeper/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </div>
+
+    <header class="hero">
+      <img class="hero-icon" src="../../assets/apps/MineSweeper/icon.png" width="96" height="96" alt="Ikona aplikácie Hľadač mín" />
+      <div class="hero-text">
+        <h1>Hľadač mín</h1>
+        <p class="lead">Klasický minesweeper offline. Retro hra s mínami a dennou výzvou.</p>
+      </div>
+    </header>
+
+    <div class="cta">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper&amp;hl=sk&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3DMineSweeper-sk" rel="noopener" target="_blank">
+        <img src="../../assets/google-play-badge.png" width="168" height="50" alt="Stiahnuť Hľadač mín - Minesweeper z Google Play" />
+      </a>
+      <a class="store-badge amazon-badge" href="https://www.amazon.com/dp/B0HPPX8NZK" rel="noopener" target="_blank">
+        <img src="../../assets/amazon-appstore-badge.svg" width="150" height="40" alt="Hľadač mín - Minesweeper – Amazon Appstore" />
+      </a>
+    </div>
+
+    <main>
+      <div class="shots" data-close="Zavrieť" data-prev="Predchádzajúce" data-next="Ďalšie">
+        <a class="shot" href="../../assets/apps/MineSweeper/sk/shot-1-lg.webp" aria-label="Zväčšiť snímku obrazovky">
+          <img src="../../assets/apps/MineSweeper/sk/shot-1.webp" width="340" height="604" alt="Hľadač mín – hlavná ponuka" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/sk/shot-2-lg.webp" aria-label="Zväčšiť snímku obrazovky">
+          <img src="../../assets/apps/MineSweeper/sk/shot-2.webp" width="340" height="604" alt="Hľadač mín – priebeh hry" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/sk/shot-3-lg.webp" aria-label="Zväčšiť snímku obrazovky">
+          <img src="../../assets/apps/MineSweeper/sk/shot-3.webp" width="340" height="604" alt="Hľadač mín – hlavolam dňa" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/sk/shot-4-lg.webp" aria-label="Zväčšiť snímku obrazovky">
+          <img src="../../assets/apps/MineSweeper/sk/shot-4.webp" width="340" height="604" alt="Hľadač mín – obchod s motívmi" loading="lazy" decoding="async" />
+        </a>
+      </div>
+
+      <h2>O hre Hľadač mín</h2>
+      <p>Hraj Minesweeper v klasickom vydaní: otvor všetky bezpečné políčka bez toho, aby si šliapol na mínu. Čísla ti povedia, koľko mín sa skrýva v susedných políčkach. Klasická logická hra s nekonečnými mínovými poľami a dennou výzvou, úplne offline.</p>
+
+      <div class="features">
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">💣</span>Ako hrať</h3>
+        <p>Každé mínové pole sa generuje nanovo a tvoj prvý ťuk je vždy bezpečný. Ťuknutím otvoríš políčko, dlhým stlačením položíš vlajku. Narazil si na mínu? Stojí ťa to život; tri míny ukončia hru.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🎯</span>Štyri úrovne obťažnosti</h3>
+        <ul>
+          <li>Ľahká: malá doska s málo mínami, ideálna na rýchlu prestávku</li>
+          <li>Stredná: klasický minesweeper</li>
+          <li>Ťažká: väčšia doska s viacerými mínami</li>
+          <li>Expert: pre skutočných pyrotechnikov</li>
+        </ul>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🗺️</span>Dobrodružný režim</h3>
+        <p>Prejdi stovky číslovaných levelov, ktoré sú postupne ťažšie. Cestuj farebnými svetmi, získaj medailu za každý level a po ceste zbieraj odmeny za míľniky.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">📅</span>Denný hlavolam</h3>
+        <p>Každý deň jedno jedinečné mínové pole. Získaj medailu od 1 do 5 hviezdičiek a buduj si sériu: 3, 7, 30 alebo dokonca 100 dní po sebe!</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🪙</span>Mince a motívy</h3>
+        <p>Za každú dokončenú hru získaš mince a môžeš ich minúť na nápovedy alebo nový vzhľad: Pole, Noc, Klasika, Púšť, Oceán, Kamufláž, Neón, Mramor, Jar, Leto, Vianoce a Halloween. Len kozmetické – žiadne pay-to-win.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🏅</span>A ešte viac</h3>
+        <ul>
+          <li>Pomoc za mince</li>
+          <li>Skener mín, ktorý za teba označí tri míny</li>
+          <li>23 úspechov, od prvej dosky až po stodňovú sériu</li>
+          <li>Podrobné štatistiky: najrýchlejší čas, bezchybné hry a ďalšie</li>
+          <li>Zen režim: bez životov, len pokojné odmínovanie</li>
+          <li>Zvuková a haptická odozva (dá sa vypnúť v nastaveniach)</li>
+          <li>Aplikácia je dostupná v mnohých jazykoch.</li>
+        </ul>
+      </section>
+      </div>
+
+      <p class="note">Hra je zadarma. Aplikácia zobrazuje reklamy, ktoré môžeš odstrániť jedným voliteľným nákupom; účet nie je potrebný.</p>
+
+      <h2>Často kladené otázky</h2>
+      <div class="faq">
+        <details>
+          <summary>Je Hľadač mín zadarma?</summary>
+          <p>Áno. Hľadač mín si môžeš zadarma stiahnuť a hrať. Aplikácia zobrazuje reklamy, ktoré môžeš odstrániť jedným voliteľným nákupom v aplikácii.</p>
+        </details>
+        <details>
+          <summary>Funguje Hľadač mín offline?</summary>
+          <p>Áno. Hľadač mín funguje bez pripojenia na internet, takže môžeš hrať v lietadle, vo vlaku alebo kdekoľvek, kde nie je Wi-Fi.</p>
+        </details>
+        <details>
+          <summary>Potrebujem na hranie Hľadač mín účet?</summary>
+          <p>Nie. Žiadna registrácia ani prihlásenie: otvor aplikáciu a hraj. Tvoje hry a nastavenia zostávajú na tvojom zariadení.</p>
+        </details>
+        <details>
+          <summary>Ako sa hrá Hľadač mín?</summary>
+          <p>Každé mínové pole sa generuje nanovo a tvoj prvý ťuk je vždy bezpečný. Ťuknutím otvoríš políčko, dlhým stlačením položíš vlajku. Narazil si na mínu? Stojí ťa to život; tri míny ukončia hru.</p>
+        </details>
+        <details>
+          <summary>Je každý deň nová výzva?</summary>
+          <p>Každý deň jedno jedinečné mínové pole. Získaj medailu od 1 do 5 hviezdičiek a buduj si sériu: 3, 7, 30 alebo dokonca 100 dní po sebe!</p>
+        </details>
+        <details>
+          <summary>Kde si môžem stiahnuť Hľadač mín?</summary>
+          <p>Hľadač mín je k dispozícii pre telefóny a tablety s Androidom na Google Play. Použi tlačidlo v hornej časti tejto stránky.</p>
+        </details>
+      </div>
+
+      <h2>Ďalšie hry, ktoré sa ti môžu páčiť</h2>
+      <div class="card-grid">
+        <a class="card" href="../../sk/sudoku/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/sudoku/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Sudoku Offline</h3>
+          <p>Hraj sudoku offline, bez wifi. Nový denný hlavolam, od ľahkých po ťažké.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../sk/nonogram/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/nonogram/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Nonogram</h3>
+          <p>Nonogram, maľované krížovky. Každý deň nový obrázok, offline.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../sk/blockpuzzle/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/blockpuzzle/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Block Puzzle</h3>
+          <p>Klasická blokovka so zen režimom. Vyplň dosku, nový denný hlavolam.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+      </div>
+
+      <h2>Právne informácie</h2>
+      <p>Nižšie nájdeš právne dokumenty, ktoré sa týkajú hry Hľadač mín.</p>
+
+      <div class="doc-links">
+        <a href="../../MineSweeper/privacy.html">Zásady ochrany osobných údajov (po anglicky)</a>
+        <a href="../../MineSweeper/terms.html">Podmienky používania (po anglicky)</a>
+      </div>
+
+      <h2>Kontakt</h2>
+      <p>Otázky, spätná väzba alebo žiadosti týkajúce sa súkromia? Napíš na <a href="mailto:joostmuijsenberg.dev@gmail.com">joostmuijsenberg.dev@gmail.com</a>.</p>
+    </main>
+
+    <footer class="site">
+      <p>&copy; <span id="year">2026</span> Joost Muijsenberg. Hobby projekt, ktorý tvorím vo voľnom čase. <a href="../../sk/">Všetky hry</a></p>
+      <nav class="lang-switch" aria-label="Jazyk"><a href="../../MineSweeper/" hreflang="en" lang="en">English</a> · <a href="../../nl/MineSweeper/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/MineSweeper/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/MineSweeper/" hreflang="es" lang="es">Español</a> · <a href="../../fr/MineSweeper/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/MineSweeper/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/MineSweeper/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/MineSweeper/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/MineSweeper/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/MineSweeper/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/MineSweeper/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/MineSweeper/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/MineSweeper/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/MineSweeper/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/MineSweeper/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/MineSweeper/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/MineSweeper/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/MineSweeper/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/MineSweeper/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/MineSweeper/" hreflang="uk" lang="uk">Українська</a> · <strong>Slovenčina</strong> · <a href="../../bg/MineSweeper/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/MineSweeper/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/MineSweeper/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/MineSweeper/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/MineSweeper/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/MineSweeper/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/MineSweeper/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/MineSweeper/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/MineSweeper/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/MineSweeper/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/MineSweeper/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/MineSweeper/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/MineSweeper/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/MineSweeper/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/MineSweeper/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </footer>
+  </div>
+  <div class="sticky-cta">
+    <img src="../../assets/apps/MineSweeper/icon.png" width="40" height="40" alt="" />
+    <div class="sticky-text"><strong>Hľadač mín</strong><span>Zadarma na Google Play</span></div>
+    <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper&amp;hl=sk&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3DMineSweeper-sk-sticky" rel="noopener" target="_blank">Inštalovať</a>
+  </div>
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>

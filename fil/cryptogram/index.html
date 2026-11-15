@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cryptogram: libreng offline na code puzzle para sa Android</title>
+  <meta name="description" content="Cryptogram para sa mahilig sa cryptoquote. I-decode ang number code araw-araw. Libre para sa Android, gumagana offline, hindi kailangan ng account." />
+  <link rel="canonical" href="https://jooostt.github.io/fil/cryptogram/" />
+  <link rel="alternate" hreflang="en" href="https://jooostt.github.io/cryptogram/" />
+  <link rel="alternate" hreflang="nl" href="https://jooostt.github.io/nl/cryptogram/" />
+  <link rel="alternate" hreflang="de" href="https://jooostt.github.io/de/cryptogram/" />
+  <link rel="alternate" hreflang="es" href="https://jooostt.github.io/es/cryptogram/" />
+  <link rel="alternate" hreflang="fr" href="https://jooostt.github.io/fr/cryptogram/" />
+  <link rel="alternate" hreflang="pt" href="https://jooostt.github.io/pt/cryptogram/" />
+  <link rel="alternate" hreflang="it" href="https://jooostt.github.io/it/cryptogram/" />
+  <link rel="alternate" hreflang="tr" href="https://jooostt.github.io/tr/cryptogram/" />
+  <link rel="alternate" hreflang="pl" href="https://jooostt.github.io/pl/cryptogram/" />
+  <link rel="alternate" hreflang="ro" href="https://jooostt.github.io/ro/cryptogram/" />
+  <link rel="alternate" hreflang="ru" href="https://jooostt.github.io/ru/cryptogram/" />
+  <link rel="alternate" hreflang="ca" href="https://jooostt.github.io/ca/cryptogram/" />
+  <link rel="alternate" hreflang="hr" href="https://jooostt.github.io/hr/cryptogram/" />
+  <link rel="alternate" hreflang="cs" href="https://jooostt.github.io/cs/cryptogram/" />
+  <link rel="alternate" hreflang="da" href="https://jooostt.github.io/da/cryptogram/" />
+  <link rel="alternate" hreflang="fi" href="https://jooostt.github.io/fi/cryptogram/" />
+  <link rel="alternate" hreflang="nb" href="https://jooostt.github.io/nb/cryptogram/" />
+  <link rel="alternate" hreflang="sv" href="https://jooostt.github.io/sv/cryptogram/" />
+  <link rel="alternate" hreflang="id" href="https://jooostt.github.io/id/cryptogram/" />
+  <link rel="alternate" hreflang="uk" href="https://jooostt.github.io/uk/cryptogram/" />
+  <link rel="alternate" hreflang="sk" href="https://jooostt.github.io/sk/cryptogram/" />
+  <link rel="alternate" hreflang="bg" href="https://jooostt.github.io/bg/cryptogram/" />
+  <link rel="alternate" hreflang="bs" href="https://jooostt.github.io/bs/cryptogram/" />
+  <link rel="alternate" hreflang="af" href="https://jooostt.github.io/af/cryptogram/" />
+  <link rel="alternate" hreflang="el" href="https://jooostt.github.io/el/cryptogram/" />
+  <link rel="alternate" hreflang="et" href="https://jooostt.github.io/et/cryptogram/" />
+  <link rel="alternate" hreflang="hu" href="https://jooostt.github.io/hu/cryptogram/" />
+  <link rel="alternate" hreflang="lt" href="https://jooostt.github.io/lt/cryptogram/" />
+  <link rel="alternate" hreflang="lv" href="https://jooostt.github.io/lv/cryptogram/" />
+  <link rel="alternate" hreflang="mk" href="https://jooostt.github.io/mk/cryptogram/" />
+  <link rel="alternate" hreflang="sl" href="https://jooostt.github.io/sl/cryptogram/" />
+  <link rel="alternate" hreflang="sq" href="https://jooostt.github.io/sq/cryptogram/" />
+  <link rel="alternate" hreflang="sr" href="https://jooostt.github.io/sr/cryptogram/" />
+  <link rel="alternate" hreflang="vi" href="https://jooostt.github.io/vi/cryptogram/" />
+  <link rel="alternate" hreflang="ms" href="https://jooostt.github.io/ms/cryptogram/" />
+  <link rel="alternate" hreflang="fil" href="https://jooostt.github.io/fil/cryptogram/" />
+  <link rel="alternate" hreflang="x-default" href="https://jooostt.github.io/cryptogram/" />
+  <meta name="author" content="Joost Muijsenberg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joost Muijsenberg" />
+  <meta property="og:title" content="Cryptogram: libreng offline na code puzzle para sa Android" />
+  <meta property="og:description" content="Cryptogram para sa mahilig sa cryptoquote. I-decode ang number code araw-araw. Libre para sa Android, gumagana offline, hindi kailangan ng account." />
+  <meta property="og:url" content="https://jooostt.github.io/fil/cryptogram/" />
+  <meta property="og:image" content="https://jooostt.github.io/assets/apps/cryptogram/fil/og.jpg" />
+  <meta property="og:locale" content="fil_PH" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cryptogram: libreng offline na code puzzle para sa Android" />
+  <meta name="twitter:description" content="Cryptogram para sa mahilig sa cryptoquote. I-decode ang number code araw-araw. Libre para sa Android, gumagana offline, hindi kailangan ng account." />
+  <meta name="twitter:image" content="https://jooostt.github.io/assets/apps/cryptogram/fil/og.jpg" />
+  <meta name="theme-color" content="#3557e8" />
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Cryptogram - Daily Puzzle",
+  "alternateName": "Cryptogram",
+  "description": "Cryptogram para sa mahilig sa cryptoquote. I-decode ang number code araw-araw.",
+  "url": "https://jooostt.github.io/fil/cryptogram/",
+  "image": "https://jooostt.github.io/assets/apps/cryptogram/fil/og.jpg",
+  "screenshot": [
+    "https://jooostt.github.io/assets/apps/cryptogram/fil/shot-1.webp",
+    "https://jooostt.github.io/assets/apps/cryptogram/fil/shot-2.webp",
+    "https://jooostt.github.io/assets/apps/cryptogram/fil/shot-3.webp",
+    "https://jooostt.github.io/assets/apps/cryptogram/fil/shot-4.webp"
+  ],
+  "inLanguage": "fil",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Joost Muijsenberg",
+    "url": "https://jooostt.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "installUrl": [
+    "https://play.google.com/store/apps/details?id=com.joostmuijsenberg.cryptogram",
+    "https://www.amazon.com/dp/B0HQ4198NP"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Mga Laro",
+      "item": "https://jooostt.github.io/fil/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cryptogram",
+      "item": "https://jooostt.github.io/fil/cryptogram/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Libre ba ang Cryptogram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oo. Libre i-download at laruin ang Cryptogram. May ads ang app, na maaari mong alisin sa isang opsyonal na in-app purchase."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Gumagana ba ang Cryptogram offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oo. Gumagana ang Cryptogram nang walang internet, kaya puwede kang maglaro sa eroplano, sa tren o kahit saan na walang Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kailangan ko ba ng account para laruin ang Cryptogram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hindi. Walang sign-up o login: buksan lang ang app at maglaro. Nananatili sa sarili mong device ang mga laro at settings mo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Paano laruin ang Cryptogram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bawat puzzle ay bagong gawa: anim hanggang sampung salita sa iisang tema, nakasulat sa number code. Pareho ang letra, pareho ang numero, saanman sa puzzle. May ilang letrang ibinibigay sa simula. Pindutin ang isang kahon, pumili ng letra sa letter bar at agad itong mapupunan sa bawat kahon na may parehong numero. Nagiging kulay-abo ang mga letrang nagamit na — purong lohikal na pagbabawas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "May bagong hamon ba araw-araw?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Isang natatanging puzzle araw-araw, pareho para sa lahat. Kumuha ng medalyang 1 hanggang 5 bituin at bumuo ng streak: 3, 7, 30 o kahit 100 araw na sunod-sunod!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Saan ko puwedeng i-download ang Cryptogram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Available ang Cryptogram para sa mga Android phone at tablet sa Google Play. Gamitin ang button sa itaas ng pahinang ito."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="app-page has-sticky" style="--app: #8b6cf0">
+  <div class="container">
+    <div class="topbar">
+      <nav class="crumbs"><a href="../../fil/">Mga Laro</a> &nbsp;/&nbsp; Cryptogram</nav>
+      <nav class="lang-switch" aria-label="Wika"><a href="../../cryptogram/" hreflang="en" lang="en">English</a> · <a href="../../nl/cryptogram/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/cryptogram/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/cryptogram/" hreflang="es" lang="es">Español</a> · <a href="../../fr/cryptogram/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/cryptogram/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/cryptogram/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/cryptogram/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/cryptogram/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/cryptogram/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/cryptogram/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/cryptogram/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/cryptogram/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/cryptogram/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/cryptogram/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/cryptogram/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/cryptogram/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/cryptogram/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/cryptogram/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/cryptogram/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/cryptogram/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/cryptogram/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/cryptogram/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/cryptogram/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/cryptogram/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/cryptogram/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/cryptogram/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/cryptogram/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/cryptogram/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/cryptogram/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/cryptogram/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/cryptogram/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/cryptogram/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/cryptogram/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/cryptogram/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <strong>Filipino</strong></nav>
+    </div>
+
+    <header class="hero">
+      <img class="hero-icon" src="../../assets/apps/cryptogram/icon.png" width="96" height="96" alt="App icon ng Cryptogram" />
+      <div class="hero-text">
+        <h1>Cryptogram</h1>
+        <p class="lead">Cryptogram para sa mahilig sa cryptoquote. I-decode ang number code araw-araw.</p>
+      </div>
+    </header>
+
+    <div class="cta">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.cryptogram&amp;hl=fil&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dcryptogram-fil" rel="noopener" target="_blank">
+        <img src="../../assets/google-play-badge.png" width="168" height="50" alt="I-download ang Cryptogram - Daily Puzzle sa Google Play" />
+      </a>
+      <a class="store-badge amazon-badge" href="https://www.amazon.com/dp/B0HQ4198NP" rel="noopener" target="_blank">
+        <img src="../../assets/amazon-appstore-badge.svg" width="150" height="40" alt="Cryptogram - Daily Puzzle – Amazon Appstore" />
+      </a>
+    </div>
+
+    <main>
+      <div class="shots" data-close="Isara" data-prev="Nakaraan" data-next="Susunod">
+        <a class="shot" href="../../assets/apps/cryptogram/fil/shot-1-lg.webp" aria-label="Palakihin ang screenshot">
+          <img src="../../assets/apps/cryptogram/fil/shot-1.webp" width="340" height="604" alt="Cryptogram – main menu" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/cryptogram/fil/shot-2-lg.webp" aria-label="Palakihin ang screenshot">
+          <img src="../../assets/apps/cryptogram/fil/shot-2.webp" width="340" height="604" alt="Cryptogram – habang naglalaro" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/cryptogram/fil/shot-3-lg.webp" aria-label="Palakihin ang screenshot">
+          <img src="../../assets/apps/cryptogram/fil/shot-3.webp" width="340" height="604" alt="Cryptogram – puzzle ng araw" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/cryptogram/fil/shot-4-lg.webp" aria-label="Palakihin ang screenshot">
+          <img src="../../assets/apps/cryptogram/fil/shot-4.webp" width="340" height="604" alt="Cryptogram – shop na may mga theme" loading="lazy" decoding="async" />
+        </a>
+      </div>
+
+      <h2>Tungkol sa Cryptogram</h2>
+      <p>Laruin ang Cryptogram, ang matalinong number code puzzle, ganap na offline. Bawat numero ay kumakatawan sa isang letra lang: lutasin silang lahat sa daily challenge, na may bagong set ng cryptogram puzzle araw-araw.</p>
+
+      <div class="features">
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🔢</span>Paano laruin</h3>
+        <p>Bawat puzzle ay bagong gawa: anim hanggang sampung salita sa iisang tema, nakasulat sa number code. Pareho ang letra, pareho ang numero, saanman sa puzzle. May ilang letrang ibinibigay sa simula. Pindutin ang isang kahon, pumili ng letra sa letter bar at agad itong mapupunan sa bawat kahon na may parehong numero. Nagiging kulay-abo ang mga letrang nagamit na — purong lohikal na pagbabawas.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🎯</span>Apat na antas ng hirap</h3>
+        <ul>
+          <li>Easy: 6 na maiikling salita at 2 ibinigay na letra</li>
+          <li>Medium: 7 salita at 2 ibinigay na letra</li>
+          <li>Hard: 8 salita at 1 ibinigay na letra</li>
+          <li>Expert: 10 salita at 1 ibinigay na letra — para sa tunay na codebreaker</li>
+        </ul>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🗺️</span>Adventure mode</h3>
+        <p>Maglakbay sa mga mundong may tema na tig-sampung level, mula easy hanggang Expert. I-unlock ang mga ito isa-isa, kumuha ng medalyang 1 hanggang 5 bituin sa bawat level at tumanggap ng bonus coins sa mga milestone sa level 10, 25, 50 at 100.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🐶</span>Mga tema</h3>
+        <p>Mga hayop, pagkain, sports, sasakyan, bansa, pelikula, musika, beer, bulaklak, laro, trabaho, isda at paglalakbay. Magkakatema ang lahat ng salita sa isang puzzle — malaking tulong sa simula.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">📅</span>Daily puzzle</h3>
+        <p>Isang natatanging puzzle araw-araw, pareho para sa lahat. Kumuha ng medalyang 1 hanggang 5 bituin at bumuo ng streak: 3, 7, 30 o kahit 100 araw na sunod-sunod!</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">💡</span>Tulong kapag naipit ka</h3>
+        <p>Ipakita ang isang letra o ipasuri ang mga sagot mo — mamarkahan ng pula ang mga maling letra. Kahit ang Expert na puzzle ay laging malulutas.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🪙</span>Coins at themes</h3>
+        <p>Kumita ng coins sa bawat natapos na level at gastusin ito sa mga bagong hitsura: Forest, Space, Neon, Wood, Marble at mga seasonal theme na Spring, Summer, Christmas at Halloween — pati mga confetti style para sa tagumpay mo. Pampaganda lang ito — walang pay-to-win.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🏅</span>At marami pang iba</h3>
+        <ul>
+          <li>23 achievement, mula sa una mong level hanggang sa isandaang araw na streak</li>
+          <li>Detalyadong statistics: pinakamabilis na oras, perpektong level at iba pa</li>
+          <li>Zen mode: patayin ang timer at lutasin ito sa sarili mong bilis</li>
+          <li>May tunog at haptic feedback (puwedeng patayin sa settings)</li>
+          <li>Available sa maraming wika</li>
+        </ul>
+      </section>
+      </div>
+
+      <p class="note">Libre laruin. May ads ang app, na maaari mong alisin sa isang opsyonal na bayad; hindi kailangan ng account.</p>
+
+      <h2>Mga madalas itanong</h2>
+      <div class="faq">
+        <details>
+          <summary>Libre ba ang Cryptogram?</summary>
+          <p>Oo. Libre i-download at laruin ang Cryptogram. May ads ang app, na maaari mong alisin sa isang opsyonal na in-app purchase.</p>
+        </details>
+        <details>
+          <summary>Gumagana ba ang Cryptogram offline?</summary>
+          <p>Oo. Gumagana ang Cryptogram nang walang internet, kaya puwede kang maglaro sa eroplano, sa tren o kahit saan na walang Wi-Fi.</p>
+        </details>
+        <details>
+          <summary>Kailangan ko ba ng account para laruin ang Cryptogram?</summary>
+          <p>Hindi. Walang sign-up o login: buksan lang ang app at maglaro. Nananatili sa sarili mong device ang mga laro at settings mo.</p>
+        </details>
+        <details>
+          <summary>Paano laruin ang Cryptogram?</summary>
+          <p>Bawat puzzle ay bagong gawa: anim hanggang sampung salita sa iisang tema, nakasulat sa number code. Pareho ang letra, pareho ang numero, saanman sa puzzle. May ilang letrang ibinibigay sa simula. Pindutin ang isang kahon, pumili ng letra sa letter bar at agad itong mapupunan sa bawat kahon na may parehong numero. Nagiging kulay-abo ang mga letrang nagamit na — purong lohikal na pagbabawas.</p>
+        </details>
+        <details>
+          <summary>May bagong hamon ba araw-araw?</summary>
+          <p>Isang natatanging puzzle araw-araw, pareho para sa lahat. Kumuha ng medalyang 1 hanggang 5 bituin at bumuo ng streak: 3, 7, 30 o kahit 100 araw na sunod-sunod!</p>
+        </details>
+        <details>
+          <summary>Saan ko puwedeng i-download ang Cryptogram?</summary>
+          <p>Available ang Cryptogram para sa mga Android phone at tablet sa Google Play. Gamitin ang button sa itaas ng pahinang ito.</p>
+        </details>
+      </div>
+
+      <h2>Iba pang laro na baka magustuhan mo</h2>
+      <div class="card-grid">
+        <a class="card" href="../../fil/crossword/" data-cat="word">
+          <img class="card-icon" src="../../assets/apps/crossword/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Crossword</h3>
+          <p>Mga crossword puzzle offline na may bagong daily crossword. Walang wifi.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../fil/wordsearch/" data-cat="word">
+          <img class="card-icon" src="../../assets/apps/wordsearch/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Word Search</h3>
+          <p>Mga word search puzzle offline na may bagong daily puzzle. Walang wifi.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../fil/wordconnect/" data-cat="word">
+          <img class="card-icon" src="../../assets/apps/wordconnect/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Word Connect</h3>
+          <p>I-swipe ang mga letra para bumuo ng salita. Anagram game na may daily challenge.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+      </div>
+
+      <h2>Legal</h2>
+      <p>Nasa ibaba ang mga legal na dokumentong naaangkop sa Cryptogram.</p>
+
+      <div class="doc-links">
+        <a href="../../cryptogram/privacy.html">Patakaran sa Privacy (sa Ingles)</a>
+        <a href="../../cryptogram/terms.html">Mga Tuntunin ng Serbisyo (sa Ingles)</a>
+      </div>
+
+      <h2>Makipag-ugnayan</h2>
+      <p>May tanong, feedback o privacy request? Mag-email sa <a href="mailto:joostmuijsenberg.dev@gmail.com">joostmuijsenberg.dev@gmail.com</a>.</p>
+    </main>
+
+    <footer class="site">
+      <p>&copy; <span id="year">2026</span> Joost Muijsenberg. Isang hobby project na ginawa ko sa libreng oras ko. <a href="../../fil/">Lahat ng laro</a></p>
+      <nav class="lang-switch" aria-label="Wika"><a href="../../cryptogram/" hreflang="en" lang="en">English</a> · <a href="../../nl/cryptogram/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/cryptogram/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/cryptogram/" hreflang="es" lang="es">Español</a> · <a href="../../fr/cryptogram/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/cryptogram/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/cryptogram/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/cryptogram/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/cryptogram/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/cryptogram/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/cryptogram/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/cryptogram/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/cryptogram/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/cryptogram/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/cryptogram/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/cryptogram/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/cryptogram/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/cryptogram/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/cryptogram/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/cryptogram/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/cryptogram/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/cryptogram/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/cryptogram/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/cryptogram/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/cryptogram/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/cryptogram/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/cryptogram/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/cryptogram/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/cryptogram/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/cryptogram/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/cryptogram/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/cryptogram/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/cryptogram/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/cryptogram/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/cryptogram/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <strong>Filipino</strong></nav>
+    </footer>
+  </div>
+  <div class="sticky-cta">
+    <img src="../../assets/apps/cryptogram/icon.png" width="40" height="40" alt="" />
+    <div class="sticky-text"><strong>Cryptogram</strong><span>Libre sa Google Play</span></div>
+    <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.cryptogram&amp;hl=fil&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dcryptogram-fil-sticky" rel="noopener" target="_blank">I-install</a>
+  </div>
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>

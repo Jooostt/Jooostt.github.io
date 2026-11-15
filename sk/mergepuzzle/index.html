@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2048 – číselný hlavolam zadarma a offline pre Android</title>
+  <meta name="description" content="Posúvaj a spájaj číselné dlaždice až po 2048. Nová denná výzva. Zadarma pre Android, funguje offline, bez účtu." />
+  <link rel="canonical" href="https://jooostt.github.io/sk/mergepuzzle/" />
+  <link rel="alternate" hreflang="en" href="https://jooostt.github.io/mergepuzzle/" />
+  <link rel="alternate" hreflang="nl" href="https://jooostt.github.io/nl/mergepuzzle/" />
+  <link rel="alternate" hreflang="de" href="https://jooostt.github.io/de/mergepuzzle/" />
+  <link rel="alternate" hreflang="es" href="https://jooostt.github.io/es/mergepuzzle/" />
+  <link rel="alternate" hreflang="fr" href="https://jooostt.github.io/fr/mergepuzzle/" />
+  <link rel="alternate" hreflang="pt" href="https://jooostt.github.io/pt/mergepuzzle/" />
+  <link rel="alternate" hreflang="it" href="https://jooostt.github.io/it/mergepuzzle/" />
+  <link rel="alternate" hreflang="tr" href="https://jooostt.github.io/tr/mergepuzzle/" />
+  <link rel="alternate" hreflang="pl" href="https://jooostt.github.io/pl/mergepuzzle/" />
+  <link rel="alternate" hreflang="ro" href="https://jooostt.github.io/ro/mergepuzzle/" />
+  <link rel="alternate" hreflang="ru" href="https://jooostt.github.io/ru/mergepuzzle/" />
+  <link rel="alternate" hreflang="ca" href="https://jooostt.github.io/ca/mergepuzzle/" />
+  <link rel="alternate" hreflang="hr" href="https://jooostt.github.io/hr/mergepuzzle/" />
+  <link rel="alternate" hreflang="cs" href="https://jooostt.github.io/cs/mergepuzzle/" />
+  <link rel="alternate" hreflang="da" href="https://jooostt.github.io/da/mergepuzzle/" />
+  <link rel="alternate" hreflang="fi" href="https://jooostt.github.io/fi/mergepuzzle/" />
+  <link rel="alternate" hreflang="nb" href="https://jooostt.github.io/nb/mergepuzzle/" />
+  <link rel="alternate" hreflang="sv" href="https://jooostt.github.io/sv/mergepuzzle/" />
+  <link rel="alternate" hreflang="id" href="https://jooostt.github.io/id/mergepuzzle/" />
+  <link rel="alternate" hreflang="uk" href="https://jooostt.github.io/uk/mergepuzzle/" />
+  <link rel="alternate" hreflang="sk" href="https://jooostt.github.io/sk/mergepuzzle/" />
+  <link rel="alternate" hreflang="bg" href="https://jooostt.github.io/bg/mergepuzzle/" />
+  <link rel="alternate" hreflang="bs" href="https://jooostt.github.io/bs/mergepuzzle/" />
+  <link rel="alternate" hreflang="af" href="https://jooostt.github.io/af/mergepuzzle/" />
+  <link rel="alternate" hreflang="el" href="https://jooostt.github.io/el/mergepuzzle/" />
+  <link rel="alternate" hreflang="et" href="https://jooostt.github.io/et/mergepuzzle/" />
+  <link rel="alternate" hreflang="hu" href="https://jooostt.github.io/hu/mergepuzzle/" />
+  <link rel="alternate" hreflang="lt" href="https://jooostt.github.io/lt/mergepuzzle/" />
+  <link rel="alternate" hreflang="lv" href="https://jooostt.github.io/lv/mergepuzzle/" />
+  <link rel="alternate" hreflang="mk" href="https://jooostt.github.io/mk/mergepuzzle/" />
+  <link rel="alternate" hreflang="sl" href="https://jooostt.github.io/sl/mergepuzzle/" />
+  <link rel="alternate" hreflang="sq" href="https://jooostt.github.io/sq/mergepuzzle/" />
+  <link rel="alternate" hreflang="sr" href="https://jooostt.github.io/sr/mergepuzzle/" />
+  <link rel="alternate" hreflang="vi" href="https://jooostt.github.io/vi/mergepuzzle/" />
+  <link rel="alternate" hreflang="ms" href="https://jooostt.github.io/ms/mergepuzzle/" />
+  <link rel="alternate" hreflang="fil" href="https://jooostt.github.io/fil/mergepuzzle/" />
+  <link rel="alternate" hreflang="x-default" href="https://jooostt.github.io/mergepuzzle/" />
+  <meta name="author" content="Joost Muijsenberg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joost Muijsenberg" />
+  <meta property="og:title" content="2048 – číselný hlavolam zadarma a offline pre Android" />
+  <meta property="og:description" content="Posúvaj a spájaj číselné dlaždice až po 2048. Nová denná výzva. Zadarma pre Android, funguje offline, bez účtu." />
+  <meta property="og:url" content="https://jooostt.github.io/sk/mergepuzzle/" />
+  <meta property="og:image" content="https://jooostt.github.io/assets/apps/mergepuzzle/sk/og.jpg" />
+  <meta property="og:locale" content="sk_SK" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="2048 – číselný hlavolam zadarma a offline pre Android" />
+  <meta name="twitter:description" content="Posúvaj a spájaj číselné dlaždice až po 2048. Nová denná výzva. Zadarma pre Android, funguje offline, bez účtu." />
+  <meta name="twitter:image" content="https://jooostt.github.io/assets/apps/mergepuzzle/sk/og.jpg" />
+  <meta name="theme-color" content="#3557e8" />
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "2048 - Spájanie čísel",
+  "alternateName": "2048",
+  "description": "Posúvaj a spájaj číselné dlaždice až po 2048. Nová denná výzva.",
+  "url": "https://jooostt.github.io/sk/mergepuzzle/",
+  "image": "https://jooostt.github.io/assets/apps/mergepuzzle/sk/og.jpg",
+  "screenshot": [
+    "https://jooostt.github.io/assets/apps/mergepuzzle/sk/shot-1.webp",
+    "https://jooostt.github.io/assets/apps/mergepuzzle/sk/shot-2.webp",
+    "https://jooostt.github.io/assets/apps/mergepuzzle/sk/shot-3.webp",
+    "https://jooostt.github.io/assets/apps/mergepuzzle/sk/shot-4.webp"
+  ],
+  "inLanguage": "sk",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Joost Muijsenberg",
+    "url": "https://jooostt.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "installUrl": [
+    "https://play.google.com/store/apps/details?id=com.joostmuijsenberg.mergepuzzle",
+    "https://www.amazon.com/dp/B0HQ494ZF3"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hry",
+      "item": "https://jooostt.github.io/sk/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "2048",
+      "item": "https://jooostt.github.io/sk/mergepuzzle/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je 2048 zadarma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Áno. 2048 si môžeš zadarma stiahnuť a hrať. Aplikácia zobrazuje reklamy, ktoré môžeš odstrániť jedným voliteľným nákupom v aplikácii."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funguje 2048 offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Áno. 2048 funguje bez pripojenia na internet, takže môžeš hrať v lietadle, vo vlaku alebo kdekoľvek, kde nie je Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Potrebujem na hranie 2048 účet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Žiadna registrácia ani prihlásenie: otvor aplikáciu a hraj. Tvoje hry a nastavenia zostávajú na tvojom zariadení."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ako sa hrá 2048?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Potiahnutím prsta hore, dole, doľava alebo doprava posunieš všetky dlaždice. Dve rovnaké dlaždice, ktoré sa stretnú, sa spoja do jednej s dvojnásobnou hodnotou: 2 + 2 = 4, 4 + 4 = 8 … až po 2048 a ďalej. Po každom ťahu pribudne nová dlaždica; keď je doska plná a nedá sa nič spojiť, hra končí."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je každý deň nová výzva?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Každý deň jedna jedinečná doska, rovnaká pre všetkých. Získaj medailu od 1 do 5 hviezdičiek a buduj si sériu: 3, 7, 30 alebo dokonca 100 dní po sebe!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kde si môžem stiahnuť 2048?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2048 je k dispozícii pre telefóny a tablety s Androidom na Google Play. Použi tlačidlo v hornej časti tejto stránky."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="app-page has-sticky" style="--app: #e3a33b">
+  <div class="container">
+    <div class="topbar">
+      <nav class="crumbs"><a href="../../sk/">Hry</a> &nbsp;/&nbsp; 2048</nav>
+      <nav class="lang-switch" aria-label="Jazyk"><a href="../../mergepuzzle/" hreflang="en" lang="en">English</a> · <a href="../../nl/mergepuzzle/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/mergepuzzle/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/mergepuzzle/" hreflang="es" lang="es">Español</a> · <a href="../../fr/mergepuzzle/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/mergepuzzle/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/mergepuzzle/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/mergepuzzle/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/mergepuzzle/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/mergepuzzle/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/mergepuzzle/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/mergepuzzle/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/mergepuzzle/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/mergepuzzle/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/mergepuzzle/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/mergepuzzle/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/mergepuzzle/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/mergepuzzle/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/mergepuzzle/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/mergepuzzle/" hreflang="uk" lang="uk">Українська</a> · <strong>Slovenčina</strong> · <a href="../../bg/mergepuzzle/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/mergepuzzle/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/mergepuzzle/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/mergepuzzle/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/mergepuzzle/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/mergepuzzle/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/mergepuzzle/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/mergepuzzle/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/mergepuzzle/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/mergepuzzle/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/mergepuzzle/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/mergepuzzle/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/mergepuzzle/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/mergepuzzle/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/mergepuzzle/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </div>
+
+    <header class="hero">
+      <img class="hero-icon" src="../../assets/apps/mergepuzzle/icon.png" width="96" height="96" alt="Ikona aplikácie 2048" />
+      <div class="hero-text">
+        <h1>2048</h1>
+        <p class="lead">Posúvaj a spájaj číselné dlaždice až po 2048. Nová denná výzva.</p>
+      </div>
+    </header>
+
+    <div class="cta">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.mergepuzzle&amp;hl=sk&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dmergepuzzle-sk" rel="noopener" target="_blank">
+        <img src="../../assets/google-play-badge.png" width="168" height="50" alt="Stiahnuť 2048 - Spájanie čísel z Google Play" />
+      </a>
+      <a class="store-badge amazon-badge" href="https://www.amazon.com/dp/B0HQ494ZF3" rel="noopener" target="_blank">
+        <img src="../../assets/amazon-appstore-badge.svg" width="150" height="40" alt="2048 - Spájanie čísel – Amazon Appstore" />
+      </a>
+    </div>
+
+    <main>
+      <div class="shots" data-close="Zavrieť" data-prev="Predchádzajúce" data-next="Ďalšie">
+        <a class="shot" href="../../assets/apps/mergepuzzle/sk/shot-1-lg.webp" aria-label="Zväčšiť snímku obrazovky">
+          <img src="../../assets/apps/mergepuzzle/sk/shot-1.webp" width="340" height="604" alt="2048 – hlavná ponuka" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/mergepuzzle/sk/shot-2-lg.webp" aria-label="Zväčšiť snímku obrazovky">
+          <img src="../../assets/apps/mergepuzzle/sk/shot-2.webp" width="340" height="604" alt="2048 – priebeh hry" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/mergepuzzle/sk/shot-3-lg.webp" aria-label="Zväčšiť snímku obrazovky">
+          <img src="../../assets/apps/mergepuzzle/sk/shot-3.webp" width="340" height="604" alt="2048 – výzva dňa" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/mergepuzzle/sk/shot-4-lg.webp" aria-label="Zväčšiť snímku obrazovky">
+          <img src="../../assets/apps/mergepuzzle/sk/shot-4.webp" width="340" height="604" alt="2048 – obchod s motívmi" loading="lazy" decoding="async" />
+        </a>
+      </div>
+
+      <h2>O hre 2048</h2>
+      <p>Hraj 2048 Merge, klasický číselný hlavolam, úplne offline. Posúvaj dosku, spájaj rovnaké dlaždice a dopracuj sa k 2048 aj ďalej v tejto hre na spájanie čísel!</p>
+
+      <div class="features">
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🔢</span>Ako hrať</h3>
+        <p>Potiahnutím prsta hore, dole, doľava alebo doprava posunieš všetky dlaždice. Dve rovnaké dlaždice, ktoré sa stretnú, sa spoja do jednej s dvojnásobnou hodnotou: 2 + 2 = 4, 4 + 4 = 8 … až po 2048 a ďalej. Po každom ťahu pribudne nová dlaždica; keď je doska plná a nedá sa nič spojiť, hra končí.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🎯</span>Štyri úrovne obťažnosti</h3>
+        <ul>
+          <li>Ľahká: priestranná doska 6×6 po 2048</li>
+          <li>Stredná: 5×5 po 2048</li>
+          <li>Ťažká: klasická doska 4×4 po 2048</li>
+          <li>Expert: 4×4 po 4096 – pre skutočných stratégov</li>
+        </ul>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🗺️</span>Dobrodružný režim</h3>
+        <p>Prejdi stovky číslovaných levelov, ktoré sú čoraz ťažšie: cieľ rastie, doska sa zmenšuje. Odomykaj ich jeden po druhom, získaj medailu za každý level a po ceste zbieraj odmeny za míľniky.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">📅</span>Denná výzva</h3>
+        <p>Každý deň jedna jedinečná doska, rovnaká pre všetkých. Získaj medailu od 1 do 5 hviezdičiek a buduj si sériu: 3, 7, 30 alebo dokonca 100 dní po sebe!</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🧰</span>Posilnenia, keď sa zasekneš</h3>
+        <p>Si zaseknutý? Posilnením na upratanie odstrániš všetky dvojky a štvorky, alebo využi druhú šancu po konci hry, ktorá ti ponechá najvyššie dlaždice.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🪙</span>Mince a motívy</h3>
+        <p>Za každý dosiahnutý cieľ získaš mince a môžeš ich minúť na posilnenia alebo nový vzhľad: Les, Vesmír, Neón, Drevo, Mramor, Vianoce a Halloween. Len kozmetické – žiadne pay-to-win.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🏅</span>A ešte viac</h3>
+        <ul>
+          <li>27 úspechov, od prvého cieľa až po stodňovú sériu</li>
+          <li>Podrobné štatistiky: najlepšie skóre, najvyššia dlaždica, perfektné hry a ďalšie</li>
+          <li>Zen režim: vypni časovač a hraj v pokoji</li>
+          <li>Zvuková a haptická odozva (dá sa vypnúť v nastaveniach)</li>
+          <li>Aplikácia je dostupná v mnohých jazykoch.</li>
+        </ul>
+      </section>
+      </div>
+
+      <p class="note">Hra je zadarma. Aplikácia zobrazuje reklamy, ktoré môžeš odstrániť jedným voliteľným nákupom; účet nie je potrebný.</p>
+
+      <h2>Často kladené otázky</h2>
+      <div class="faq">
+        <details>
+          <summary>Je 2048 zadarma?</summary>
+          <p>Áno. 2048 si môžeš zadarma stiahnuť a hrať. Aplikácia zobrazuje reklamy, ktoré môžeš odstrániť jedným voliteľným nákupom v aplikácii.</p>
+        </details>
+        <details>
+          <summary>Funguje 2048 offline?</summary>
+          <p>Áno. 2048 funguje bez pripojenia na internet, takže môžeš hrať v lietadle, vo vlaku alebo kdekoľvek, kde nie je Wi-Fi.</p>
+        </details>
+        <details>
+          <summary>Potrebujem na hranie 2048 účet?</summary>
+          <p>Nie. Žiadna registrácia ani prihlásenie: otvor aplikáciu a hraj. Tvoje hry a nastavenia zostávajú na tvojom zariadení.</p>
+        </details>
+        <details>
+          <summary>Ako sa hrá 2048?</summary>
+          <p>Potiahnutím prsta hore, dole, doľava alebo doprava posunieš všetky dlaždice. Dve rovnaké dlaždice, ktoré sa stretnú, sa spoja do jednej s dvojnásobnou hodnotou: 2 + 2 = 4, 4 + 4 = 8 … až po 2048 a ďalej. Po každom ťahu pribudne nová dlaždica; keď je doska plná a nedá sa nič spojiť, hra končí.</p>
+        </details>
+        <details>
+          <summary>Je každý deň nová výzva?</summary>
+          <p>Každý deň jedna jedinečná doska, rovnaká pre všetkých. Získaj medailu od 1 do 5 hviezdičiek a buduj si sériu: 3, 7, 30 alebo dokonca 100 dní po sebe!</p>
+        </details>
+        <details>
+          <summary>Kde si môžem stiahnuť 2048?</summary>
+          <p>2048 je k dispozícii pre telefóny a tablety s Androidom na Google Play. Použi tlačidlo v hornej časti tejto stránky.</p>
+        </details>
+      </div>
+
+      <h2>Ďalšie hry, ktoré sa ti môžu páčiť</h2>
+      <div class="card-grid">
+        <a class="card" href="../../sk/blockpuzzle/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/blockpuzzle/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Block Puzzle</h3>
+          <p>Klasická blokovka so zen režimom. Vyplň dosku, nový denný hlavolam.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../sk/sudoku/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/sudoku/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Sudoku Offline</h3>
+          <p>Hraj sudoku offline, bez wifi. Nový denný hlavolam, od ľahkých po ťažké.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../sk/MineSweeper/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/MineSweeper/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Hľadač mín</h3>
+          <p>Klasický minesweeper offline. Retro hra s mínami a dennou výzvou.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+      </div>
+
+      <h2>Právne informácie</h2>
+      <p>Nižšie nájdeš právne dokumenty, ktoré sa týkajú hry 2048.</p>
+
+      <div class="doc-links">
+        <a href="../../mergepuzzle/privacy.html">Zásady ochrany osobných údajov (po anglicky)</a>
+        <a href="../../mergepuzzle/terms.html">Podmienky používania (po anglicky)</a>
+      </div>
+
+      <h2>Kontakt</h2>
+      <p>Otázky, spätná väzba alebo žiadosti týkajúce sa súkromia? Napíš na <a href="mailto:joostmuijsenberg.dev@gmail.com">joostmuijsenberg.dev@gmail.com</a>.</p>
+    </main>
+
+    <footer class="site">
+      <p>&copy; <span id="year">2026</span> Joost Muijsenberg. Hobby projekt, ktorý tvorím vo voľnom čase. <a href="../../sk/">Všetky hry</a></p>
+      <nav class="lang-switch" aria-label="Jazyk"><a href="../../mergepuzzle/" hreflang="en" lang="en">English</a> · <a href="../../nl/mergepuzzle/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/mergepuzzle/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/mergepuzzle/" hreflang="es" lang="es">Español</a> · <a href="../../fr/mergepuzzle/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/mergepuzzle/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/mergepuzzle/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/mergepuzzle/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/mergepuzzle/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/mergepuzzle/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/mergepuzzle/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/mergepuzzle/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/mergepuzzle/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/mergepuzzle/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/mergepuzzle/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/mergepuzzle/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/mergepuzzle/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/mergepuzzle/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/mergepuzzle/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/mergepuzzle/" hreflang="uk" lang="uk">Українська</a> · <strong>Slovenčina</strong> · <a href="../../bg/mergepuzzle/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/mergepuzzle/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/mergepuzzle/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/mergepuzzle/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/mergepuzzle/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/mergepuzzle/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/mergepuzzle/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/mergepuzzle/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/mergepuzzle/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/mergepuzzle/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/mergepuzzle/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/mergepuzzle/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/mergepuzzle/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/mergepuzzle/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/mergepuzzle/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </footer>
+  </div>
+  <div class="sticky-cta">
+    <img src="../../assets/apps/mergepuzzle/icon.png" width="40" height="40" alt="" />
+    <div class="sticky-text"><strong>2048</strong><span>Zadarma na Google Play</span></div>
+    <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.mergepuzzle&amp;hl=sk&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dmergepuzzle-sk-sticky" rel="noopener" target="_blank">Inštalovať</a>
+  </div>
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>

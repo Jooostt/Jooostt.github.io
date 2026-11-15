@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yhdistä Numerot: numeropulma ilmaiseksi ja offline-tilassa Androidille</title>
+  <meta name="description" content="Yhdistä numerot joiden summa on 10. Uusi pulma joka päivä, täysin offline. Ilmainen Androidille, toimii offline-tilassa, tiliä ei tarvita." />
+  <link rel="canonical" href="https://jooostt.github.io/fi/numbermatch/" />
+  <link rel="alternate" hreflang="en" href="https://jooostt.github.io/numbermatch/" />
+  <link rel="alternate" hreflang="nl" href="https://jooostt.github.io/nl/numbermatch/" />
+  <link rel="alternate" hreflang="de" href="https://jooostt.github.io/de/numbermatch/" />
+  <link rel="alternate" hreflang="es" href="https://jooostt.github.io/es/numbermatch/" />
+  <link rel="alternate" hreflang="fr" href="https://jooostt.github.io/fr/numbermatch/" />
+  <link rel="alternate" hreflang="pt" href="https://jooostt.github.io/pt/numbermatch/" />
+  <link rel="alternate" hreflang="it" href="https://jooostt.github.io/it/numbermatch/" />
+  <link rel="alternate" hreflang="tr" href="https://jooostt.github.io/tr/numbermatch/" />
+  <link rel="alternate" hreflang="pl" href="https://jooostt.github.io/pl/numbermatch/" />
+  <link rel="alternate" hreflang="ro" href="https://jooostt.github.io/ro/numbermatch/" />
+  <link rel="alternate" hreflang="ru" href="https://jooostt.github.io/ru/numbermatch/" />
+  <link rel="alternate" hreflang="ca" href="https://jooostt.github.io/ca/numbermatch/" />
+  <link rel="alternate" hreflang="hr" href="https://jooostt.github.io/hr/numbermatch/" />
+  <link rel="alternate" hreflang="cs" href="https://jooostt.github.io/cs/numbermatch/" />
+  <link rel="alternate" hreflang="da" href="https://jooostt.github.io/da/numbermatch/" />
+  <link rel="alternate" hreflang="fi" href="https://jooostt.github.io/fi/numbermatch/" />
+  <link rel="alternate" hreflang="nb" href="https://jooostt.github.io/nb/numbermatch/" />
+  <link rel="alternate" hreflang="sv" href="https://jooostt.github.io/sv/numbermatch/" />
+  <link rel="alternate" hreflang="id" href="https://jooostt.github.io/id/numbermatch/" />
+  <link rel="alternate" hreflang="uk" href="https://jooostt.github.io/uk/numbermatch/" />
+  <link rel="alternate" hreflang="sk" href="https://jooostt.github.io/sk/numbermatch/" />
+  <link rel="alternate" hreflang="bg" href="https://jooostt.github.io/bg/numbermatch/" />
+  <link rel="alternate" hreflang="bs" href="https://jooostt.github.io/bs/numbermatch/" />
+  <link rel="alternate" hreflang="af" href="https://jooostt.github.io/af/numbermatch/" />
+  <link rel="alternate" hreflang="el" href="https://jooostt.github.io/el/numbermatch/" />
+  <link rel="alternate" hreflang="et" href="https://jooostt.github.io/et/numbermatch/" />
+  <link rel="alternate" hreflang="hu" href="https://jooostt.github.io/hu/numbermatch/" />
+  <link rel="alternate" hreflang="lt" href="https://jooostt.github.io/lt/numbermatch/" />
+  <link rel="alternate" hreflang="lv" href="https://jooostt.github.io/lv/numbermatch/" />
+  <link rel="alternate" hreflang="mk" href="https://jooostt.github.io/mk/numbermatch/" />
+  <link rel="alternate" hreflang="sl" href="https://jooostt.github.io/sl/numbermatch/" />
+  <link rel="alternate" hreflang="sq" href="https://jooostt.github.io/sq/numbermatch/" />
+  <link rel="alternate" hreflang="sr" href="https://jooostt.github.io/sr/numbermatch/" />
+  <link rel="alternate" hreflang="vi" href="https://jooostt.github.io/vi/numbermatch/" />
+  <link rel="alternate" hreflang="ms" href="https://jooostt.github.io/ms/numbermatch/" />
+  <link rel="alternate" hreflang="fil" href="https://jooostt.github.io/fil/numbermatch/" />
+  <link rel="alternate" hreflang="x-default" href="https://jooostt.github.io/numbermatch/" />
+  <meta name="author" content="Joost Muijsenberg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joost Muijsenberg" />
+  <meta property="og:title" content="Yhdistä Numerot: numeropulma ilmaiseksi ja offline-tilassa Androidille" />
+  <meta property="og:description" content="Yhdistä numerot joiden summa on 10. Uusi pulma joka päivä, täysin offline. Ilmainen Androidille, toimii offline-tilassa, tiliä ei tarvita." />
+  <meta property="og:url" content="https://jooostt.github.io/fi/numbermatch/" />
+  <meta property="og:image" content="https://jooostt.github.io/assets/apps/numbermatch/fi/og.jpg" />
+  <meta property="og:locale" content="fi_FI" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yhdistä Numerot: numeropulma ilmaiseksi ja offline-tilassa Androidille" />
+  <meta name="twitter:description" content="Yhdistä numerot joiden summa on 10. Uusi pulma joka päivä, täysin offline. Ilmainen Androidille, toimii offline-tilassa, tiliä ei tarvita." />
+  <meta name="twitter:image" content="https://jooostt.github.io/assets/apps/numbermatch/fi/og.jpg" />
+  <meta name="theme-color" content="#3557e8" />
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Yhdistä Numerot - Pulma",
+  "alternateName": "Yhdistä Numerot",
+  "description": "Yhdistä numerot joiden summa on 10. Uusi pulma joka päivä, täysin offline.",
+  "url": "https://jooostt.github.io/fi/numbermatch/",
+  "image": "https://jooostt.github.io/assets/apps/numbermatch/fi/og.jpg",
+  "screenshot": [
+    "https://jooostt.github.io/assets/apps/numbermatch/fi/shot-1.webp",
+    "https://jooostt.github.io/assets/apps/numbermatch/fi/shot-2.webp",
+    "https://jooostt.github.io/assets/apps/numbermatch/fi/shot-3.webp",
+    "https://jooostt.github.io/assets/apps/numbermatch/fi/shot-4.webp"
+  ],
+  "inLanguage": "fi",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Joost Muijsenberg",
+    "url": "https://jooostt.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "installUrl": [
+    "https://play.google.com/store/apps/details?id=com.joostmuijsenberg.numbermatch",
+    "https://www.amazon.com/dp/B0HQ4FRTPT"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Pelit",
+      "item": "https://jooostt.github.io/fi/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Yhdistä Numerot",
+      "item": "https://jooostt.github.io/fi/numbermatch/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Onko Yhdistä Numerot ilmainen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kyllä. Yhdistä Numerot on ilmainen ladata ja pelata. Sovellus näyttää mainoksia, jotka voit poistaa yhdellä vapaaehtoisella sovelluksen sisäisellä ostoksella."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Toimiiko Yhdistä Numerot offline-tilassa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kyllä. Yhdistä Numerot toimii ilman internetyhteyttä, joten voit pelata lentokoneessa, junassa tai missä tahansa ilman Wi-Fiä."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tarvitsenko tilin pelatakseni peliä Yhdistä Numerot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Et. Rekisteröitymistä tai kirjautumista ei ole: avaa sovellus ja pelaa. Pelisi ja asetuksesi pysyvät omalla laitteellasi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miten peliä Yhdistä Numerot pelataan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Napauta numeroa ja sitten sen paria: yhdessä ne tekevät 10 (esimerkiksi 3 ja 7) tai ne ovat sama numero. Kahden on nähtävä toisensa: vierekkäin (myös vinottain) tai samalla rivillä, sarakkeessa tai diagonaalilla niin, että välissä on vain tyhjiä ruutuja. Joka parin jälkeen kaikki laskeutuu alas ja ylhäältä putoaa uusia numeroita — lauta on koko ajan liikkeessä."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Onko joka päivä uusi haaste?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yksi ainutlaatuinen lauta joka päivä, sama kaikille. Ansaitse mitali ja kasvata putkea: 3, 7, 30 tai jopa 100 päivää peräkkäin!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mistä voin ladata pelin Yhdistä Numerot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yhdistä Numerot löytyy Android-puhelimille ja -tableteille Google Playsta. Käytä tämän sivun yläreunassa olevaa painiketta."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="app-page has-sticky" style="--app: #2b7de0">
+  <div class="container">
+    <div class="topbar">
+      <nav class="crumbs"><a href="../../fi/">Pelit</a> &nbsp;/&nbsp; Yhdistä Numerot</nav>
+      <nav class="lang-switch" aria-label="Kieli"><a href="../../numbermatch/" hreflang="en" lang="en">English</a> · <a href="../../nl/numbermatch/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/numbermatch/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/numbermatch/" hreflang="es" lang="es">Español</a> · <a href="../../fr/numbermatch/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/numbermatch/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/numbermatch/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/numbermatch/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/numbermatch/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/numbermatch/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/numbermatch/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/numbermatch/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/numbermatch/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/numbermatch/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/numbermatch/" hreflang="da" lang="da">Dansk</a> · <strong>Suomi</strong> · <a href="../../nb/numbermatch/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/numbermatch/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/numbermatch/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/numbermatch/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/numbermatch/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/numbermatch/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/numbermatch/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/numbermatch/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/numbermatch/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/numbermatch/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/numbermatch/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/numbermatch/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/numbermatch/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/numbermatch/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/numbermatch/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/numbermatch/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/numbermatch/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/numbermatch/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/numbermatch/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/numbermatch/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </div>
+
+    <header class="hero">
+      <img class="hero-icon" src="../../assets/apps/numbermatch/icon.png" width="96" height="96" alt="Yhdistä Numerot-sovelluksen kuvake" />
+      <div class="hero-text">
+        <h1>Yhdistä Numerot</h1>
+        <p class="lead">Yhdistä numerot joiden summa on 10. Uusi pulma joka päivä, täysin offline.</p>
+      </div>
+    </header>
+
+    <div class="cta">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.numbermatch&amp;hl=fi&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dnumbermatch-fi" rel="noopener" target="_blank">
+        <img src="../../assets/google-play-badge.png" width="168" height="50" alt="Lataa Yhdistä Numerot - Pulma Google Playsta" />
+      </a>
+      <a class="store-badge amazon-badge" href="https://www.amazon.com/dp/B0HQ4FRTPT" rel="noopener" target="_blank">
+        <img src="../../assets/amazon-appstore-badge.svg" width="150" height="40" alt="Yhdistä Numerot - Pulma – Amazon Appstore" />
+      </a>
+    </div>
+
+    <main>
+      <div class="shots" data-close="Sulje" data-prev="Edellinen" data-next="Seuraava">
+        <a class="shot" href="../../assets/apps/numbermatch/fi/shot-1-lg.webp" aria-label="Suurenna kuvakaappaus">
+          <img src="../../assets/apps/numbermatch/fi/shot-1.webp" width="340" height="604" alt="Yhdistä Numerot – päävalikko" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/numbermatch/fi/shot-2-lg.webp" aria-label="Suurenna kuvakaappaus">
+          <img src="../../assets/apps/numbermatch/fi/shot-2.webp" width="340" height="604" alt="Yhdistä Numerot – pelitilanne" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/numbermatch/fi/shot-3-lg.webp" aria-label="Suurenna kuvakaappaus">
+          <img src="../../assets/apps/numbermatch/fi/shot-3.webp" width="340" height="604" alt="Yhdistä Numerot – uudet numerot putoavat paikoilleen" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/numbermatch/fi/shot-4-lg.webp" aria-label="Suurenna kuvakaappaus">
+          <img src="../../assets/apps/numbermatch/fi/shot-4.webp" width="340" height="604" alt="Yhdistä Numerot – päivän pulma" loading="lazy" decoding="async" />
+        </a>
+      </div>
+
+      <h2>Tietoa pelistä Yhdistä Numerot</h2>
+      <p>Pelaa Yhdistä Numerot: napauta kahta numeroa, joiden summa on 10 tai jotka ovat samat, ja tyhjennä lauta. Opit minuutissa, etkä malta lopettaa — milloin vain, missä vain, täysin offline.</p>
+
+      <div class="features">
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🔢</span>Näin pelaat</h3>
+        <p>Napauta numeroa ja sitten sen paria: yhdessä ne tekevät 10 (esimerkiksi 3 ja 7) tai ne ovat sama numero. Kahden on nähtävä toisensa: vierekkäin (myös vinottain) tai samalla rivillä, sarakkeessa tai diagonaalilla niin, että välissä on vain tyhjiä ruutuja. Joka parin jälkeen kaikki laskeutuu alas ja ylhäältä putoaa uusia numeroita — lauta on koko ajan liikkeessä.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🎯</span>Neljä vaikeustasoa</h3>
+        <ul>
+          <li>Helppo: 6×6, runsaasti siirtoja opetteluun</li>
+          <li>Keskitaso: 7×7, mukavan tasapainoinen</li>
+          <li>Vaikea: 8×8, lauta pysyy täytenä — naapuruus ratkaisee</li>
+          <li>Asiantuntija: 9×9, kapeat marginaalit, todellisille numeronikkareille</li>
+        </ul>
+        <p>Jokainen yritys maksaa siirron, myös huti. Mitä enemmän siirtoja jää, sitä enemmän tähtiä: 1, 2 tai 3.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🗺️</span>Seikkailu</h3>
+        <p>Matkaa kahdeksan lukumaailman läpi — Neon, Kosmos, Valtameri, Viidakko, Tulivuori, Jää, Autiomaa ja Revontulet — kymmenen tasoa maailmaa kohti ja virstanpylväsbonuksia matkan varrella. Jokaisella maailmalla on kartalla oma tunnelmansa.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">📅</span>Päivän pulma</h3>
+        <p>Yksi ainutlaatuinen lauta joka päivä, sama kaikille. Ansaitse mitali ja kasvata putkea: 3, 7, 30 tai jopa 100 päivää peräkkäin!</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">💡</span>Apua jumitilanteeseen</h3>
+        <p>Vihjeitä, sekoituksen tai +5 siirtoa epäonnistuneen tason jälkeen saat kolikoilla tai lyhyellä mainoksella — ja jos siirtoja ei todella ole jäljellä, lauta sekoitetaan ilmaiseksi.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🪙</span>Kolikot ja teemat</h3>
+        <p>Ansaitse kolikoita jokaisesta läpäistystä tasosta, päivän pulmasta ja päivittäisestä arkusta. Käytä ne kaupassa uusiin ulkoasuihin: Vaalea, Yö, Pastelli, Tumma, Metsä, Avaruus, Neon, Puu, Marmori ja kausiteemat sekä konfetit. Vain ulkoasua — ei pay-to-winiä.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🏅</span>Ja vielä</h3>
+        <ul>
+          <li>24 saavutusta, ensimmäisestä tasosta sadan päivän putkeen</li>
+          <li>Tarkat tilastot: nopein aika, täydelliset tasot ja muuta</li>
+          <li>Zen-tila: piilota ajastin ja pelaa omaan tahtiin</li>
+          <li>Äänet ja tärinä (voi kytkeä pois asetuksista)</li>
+          <li>Saatavilla englanniksi, hollanniksi, espanjaksi, saksaksi, ranskaksi, portugaliksi, italiaksi ja turkiksi</li>
+        </ul>
+      </section>
+      </div>
+
+      <p class="note">Ilmainen pelata. Sovellus näyttää mainoksia, jotka voit poistaa yhdellä vapaaehtoisella ostoksella; tiliä ei tarvita.</p>
+
+      <h2>Usein kysytyt kysymykset</h2>
+      <div class="faq">
+        <details>
+          <summary>Onko Yhdistä Numerot ilmainen?</summary>
+          <p>Kyllä. Yhdistä Numerot on ilmainen ladata ja pelata. Sovellus näyttää mainoksia, jotka voit poistaa yhdellä vapaaehtoisella sovelluksen sisäisellä ostoksella.</p>
+        </details>
+        <details>
+          <summary>Toimiiko Yhdistä Numerot offline-tilassa?</summary>
+          <p>Kyllä. Yhdistä Numerot toimii ilman internetyhteyttä, joten voit pelata lentokoneessa, junassa tai missä tahansa ilman Wi-Fiä.</p>
+        </details>
+        <details>
+          <summary>Tarvitsenko tilin pelatakseni peliä Yhdistä Numerot?</summary>
+          <p>Et. Rekisteröitymistä tai kirjautumista ei ole: avaa sovellus ja pelaa. Pelisi ja asetuksesi pysyvät omalla laitteellasi.</p>
+        </details>
+        <details>
+          <summary>Miten peliä Yhdistä Numerot pelataan?</summary>
+          <p>Napauta numeroa ja sitten sen paria: yhdessä ne tekevät 10 (esimerkiksi 3 ja 7) tai ne ovat sama numero. Kahden on nähtävä toisensa: vierekkäin (myös vinottain) tai samalla rivillä, sarakkeessa tai diagonaalilla niin, että välissä on vain tyhjiä ruutuja. Joka parin jälkeen kaikki laskeutuu alas ja ylhäältä putoaa uusia numeroita — lauta on koko ajan liikkeessä.</p>
+        </details>
+        <details>
+          <summary>Onko joka päivä uusi haaste?</summary>
+          <p>Yksi ainutlaatuinen lauta joka päivä, sama kaikille. Ansaitse mitali ja kasvata putkea: 3, 7, 30 tai jopa 100 päivää peräkkäin!</p>
+        </details>
+        <details>
+          <summary>Mistä voin ladata pelin Yhdistä Numerot?</summary>
+          <p>Yhdistä Numerot löytyy Android-puhelimille ja -tableteille Google Playsta. Käytä tämän sivun yläreunassa olevaa painiketta.</p>
+        </details>
+      </div>
+
+      <h2>Lisää pelejä, joista saatat pitää</h2>
+      <div class="card-grid">
+        <a class="card" href="../../fi/sudoku/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/sudoku/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Sudoku</h3>
+          <p>Klassinen sudoku. Loputtomasti pulmia ja uusi haaste joka päivä.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../fi/blockpuzzle/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/blockpuzzle/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Palikkapulma</h3>
+          <p>Täytä lauta kokonaan. Aina ratkeaa, joka päivä uusi haaste.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../fi/nonogram/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/nonogram/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Nonogram</h3>
+          <p>Klassinen nonogrammi. Loputtomasti pulmia ja uusi haaste joka päivä.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+      </div>
+
+      <h2>Lakitiedot</h2>
+      <p>Alta löydät pelin Yhdistä Numerot lakiasiakirjat.</p>
+
+      <div class="doc-links">
+        <a href="../../numbermatch/privacy.html">Tietosuojakäytäntö (englanniksi)</a>
+        <a href="../../numbermatch/terms.html">Käyttöehdot (englanniksi)</a>
+      </div>
+
+      <h2>Yhteystiedot</h2>
+      <p>Kysyttävää, palautetta tai tietosuojapyyntö? Kirjoita osoitteeseen <a href="mailto:joostmuijsenberg.dev@gmail.com">joostmuijsenberg.dev@gmail.com</a>.</p>
+    </main>
+
+    <footer class="site">
+      <p>&copy; <span id="year">2026</span> Joost Muijsenberg. Harrasteprojekti, tehty vapaa-ajallani. <a href="../../fi/">Kaikki pelit</a></p>
+      <nav class="lang-switch" aria-label="Kieli"><a href="../../numbermatch/" hreflang="en" lang="en">English</a> · <a href="../../nl/numbermatch/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/numbermatch/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/numbermatch/" hreflang="es" lang="es">Español</a> · <a href="../../fr/numbermatch/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/numbermatch/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/numbermatch/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/numbermatch/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/numbermatch/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/numbermatch/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/numbermatch/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/numbermatch/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/numbermatch/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/numbermatch/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/numbermatch/" hreflang="da" lang="da">Dansk</a> · <strong>Suomi</strong> · <a href="../../nb/numbermatch/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/numbermatch/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/numbermatch/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/numbermatch/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/numbermatch/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/numbermatch/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/numbermatch/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/numbermatch/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/numbermatch/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/numbermatch/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/numbermatch/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/numbermatch/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/numbermatch/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/numbermatch/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/numbermatch/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/numbermatch/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/numbermatch/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/numbermatch/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/numbermatch/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/numbermatch/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </footer>
+  </div>
+  <div class="sticky-cta">
+    <img src="../../assets/apps/numbermatch/icon.png" width="40" height="40" alt="" />
+    <div class="sticky-text"><strong>Yhdistä Numerot</strong><span>Ilmainen Google Playssa</span></div>
+    <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.numbermatch&amp;hl=fi&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dnumbermatch-fi-sticky" rel="noopener" target="_blank">Asenna</a>
+  </div>
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>

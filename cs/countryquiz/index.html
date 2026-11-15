@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kvíz – kvíz o vlajkách a hlavních městech zdarma a offline pro Android</title>
+  <meta name="description" content="Zeměpisný kvíz o vlajkách a hlavních městech 193 zemí světa. Zdarma. Zdarma pro Android, funguje offline, bez účtu." />
+  <link rel="canonical" href="https://jooostt.github.io/cs/countryquiz/" />
+  <link rel="alternate" hreflang="en" href="https://jooostt.github.io/countryquiz/" />
+  <link rel="alternate" hreflang="nl" href="https://jooostt.github.io/nl/countryquiz/" />
+  <link rel="alternate" hreflang="de" href="https://jooostt.github.io/de/countryquiz/" />
+  <link rel="alternate" hreflang="es" href="https://jooostt.github.io/es/countryquiz/" />
+  <link rel="alternate" hreflang="fr" href="https://jooostt.github.io/fr/countryquiz/" />
+  <link rel="alternate" hreflang="pt" href="https://jooostt.github.io/pt/countryquiz/" />
+  <link rel="alternate" hreflang="it" href="https://jooostt.github.io/it/countryquiz/" />
+  <link rel="alternate" hreflang="tr" href="https://jooostt.github.io/tr/countryquiz/" />
+  <link rel="alternate" hreflang="pl" href="https://jooostt.github.io/pl/countryquiz/" />
+  <link rel="alternate" hreflang="ro" href="https://jooostt.github.io/ro/countryquiz/" />
+  <link rel="alternate" hreflang="ru" href="https://jooostt.github.io/ru/countryquiz/" />
+  <link rel="alternate" hreflang="ca" href="https://jooostt.github.io/ca/countryquiz/" />
+  <link rel="alternate" hreflang="hr" href="https://jooostt.github.io/hr/countryquiz/" />
+  <link rel="alternate" hreflang="cs" href="https://jooostt.github.io/cs/countryquiz/" />
+  <link rel="alternate" hreflang="da" href="https://jooostt.github.io/da/countryquiz/" />
+  <link rel="alternate" hreflang="fi" href="https://jooostt.github.io/fi/countryquiz/" />
+  <link rel="alternate" hreflang="nb" href="https://jooostt.github.io/nb/countryquiz/" />
+  <link rel="alternate" hreflang="sv" href="https://jooostt.github.io/sv/countryquiz/" />
+  <link rel="alternate" hreflang="id" href="https://jooostt.github.io/id/countryquiz/" />
+  <link rel="alternate" hreflang="uk" href="https://jooostt.github.io/uk/countryquiz/" />
+  <link rel="alternate" hreflang="sk" href="https://jooostt.github.io/sk/countryquiz/" />
+  <link rel="alternate" hreflang="bg" href="https://jooostt.github.io/bg/countryquiz/" />
+  <link rel="alternate" hreflang="bs" href="https://jooostt.github.io/bs/countryquiz/" />
+  <link rel="alternate" hreflang="af" href="https://jooostt.github.io/af/countryquiz/" />
+  <link rel="alternate" hreflang="el" href="https://jooostt.github.io/el/countryquiz/" />
+  <link rel="alternate" hreflang="et" href="https://jooostt.github.io/et/countryquiz/" />
+  <link rel="alternate" hreflang="hu" href="https://jooostt.github.io/hu/countryquiz/" />
+  <link rel="alternate" hreflang="lt" href="https://jooostt.github.io/lt/countryquiz/" />
+  <link rel="alternate" hreflang="lv" href="https://jooostt.github.io/lv/countryquiz/" />
+  <link rel="alternate" hreflang="mk" href="https://jooostt.github.io/mk/countryquiz/" />
+  <link rel="alternate" hreflang="sl" href="https://jooostt.github.io/sl/countryquiz/" />
+  <link rel="alternate" hreflang="sq" href="https://jooostt.github.io/sq/countryquiz/" />
+  <link rel="alternate" hreflang="sr" href="https://jooostt.github.io/sr/countryquiz/" />
+  <link rel="alternate" hreflang="vi" href="https://jooostt.github.io/vi/countryquiz/" />
+  <link rel="alternate" hreflang="ms" href="https://jooostt.github.io/ms/countryquiz/" />
+  <link rel="alternate" hreflang="fil" href="https://jooostt.github.io/fil/countryquiz/" />
+  <link rel="alternate" hreflang="x-default" href="https://jooostt.github.io/countryquiz/" />
+  <meta name="author" content="Joost Muijsenberg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joost Muijsenberg" />
+  <meta property="og:title" content="Kvíz – kvíz o vlajkách a hlavních městech zdarma a offline pro Android" />
+  <meta property="og:description" content="Zeměpisný kvíz o vlajkách a hlavních městech 193 zemí světa. Zdarma. Zdarma pro Android, funguje offline, bez účtu." />
+  <meta property="og:url" content="https://jooostt.github.io/cs/countryquiz/" />
+  <meta property="og:image" content="https://jooostt.github.io/assets/apps/countryquiz/cs/og.jpg" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kvíz – kvíz o vlajkách a hlavních městech zdarma a offline pro Android" />
+  <meta name="twitter:description" content="Zeměpisný kvíz o vlajkách a hlavních městech 193 zemí světa. Zdarma. Zdarma pro Android, funguje offline, bez účtu." />
+  <meta name="twitter:image" content="https://jooostt.github.io/assets/apps/countryquiz/cs/og.jpg" />
+  <meta name="theme-color" content="#3557e8" />
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Kvíz: Vlajky a hlavní města",
+  "alternateName": "Kvíz",
+  "description": "Zeměpisný kvíz o vlajkách a hlavních městech 193 zemí světa. Zdarma.",
+  "url": "https://jooostt.github.io/cs/countryquiz/",
+  "image": "https://jooostt.github.io/assets/apps/countryquiz/cs/og.jpg",
+  "screenshot": [
+    "https://jooostt.github.io/assets/apps/countryquiz/cs/shot-1.webp",
+    "https://jooostt.github.io/assets/apps/countryquiz/cs/shot-2.webp",
+    "https://jooostt.github.io/assets/apps/countryquiz/cs/shot-3.webp",
+    "https://jooostt.github.io/assets/apps/countryquiz/cs/shot-4.webp"
+  ],
+  "inLanguage": "cs",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Joost Muijsenberg",
+    "url": "https://jooostt.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "installUrl": [
+    "https://play.google.com/store/apps/details?id=com.joostmuijsenberg.countryquiz",
+    "https://www.amazon.com/dp/B0HPPSVMN6"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hry",
+      "item": "https://jooostt.github.io/cs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Kvíz",
+      "item": "https://jooostt.github.io/cs/countryquiz/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Je Kvíz zdarma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Kvíz si můžeš zdarma stáhnout a hrát. Aplikace zobrazuje reklamy, které můžeš odstranit jedním volitelným nákupem v aplikaci."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funguje Kvíz offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Kvíz funguje bez připojení k internetu, takže můžeš hrát v letadle, ve vlaku nebo kdekoli, kde není Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Potřebuju k hraní Kvíz účet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Žádná registrace ani přihlášení: otevři aplikaci a hraj. Tvé hry a nastavení zůstávají na tvém zařízení."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak se hraje Kvíz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hrajte zeměpisný kvíz pro celý svět: kvíz o vlajkách a kvíz o hlavních městech v jedné aplikaci. Učte se z mapy a ze seznamu všech 193 zemí (všechny členské státy OSN), pět druhů otázek, deset v každém kole."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je každý den nová výzva?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Deset otázek denně, pro všechny na světě stejné. Získejte medaili za 1 až 3 hvězdičky a budujte svou sérii: 3, 7, 30 nebo dokonce 100 dní v řadě!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kde si můžu stáhnout Kvíz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kvíz je k dispozici pro telefony a tablety s Androidem na Google Play. Použij tlačítko v horní části této stránky."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="app-page has-sticky" style="--app: #2f9be0">
+  <div class="container">
+    <div class="topbar">
+      <nav class="crumbs"><a href="../../cs/">Hry</a> &nbsp;/&nbsp; Kvíz</nav>
+      <nav class="lang-switch" aria-label="Jazyk"><a href="../../countryquiz/" hreflang="en" lang="en">English</a> · <a href="../../nl/countryquiz/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/countryquiz/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/countryquiz/" hreflang="es" lang="es">Español</a> · <a href="../../fr/countryquiz/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/countryquiz/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/countryquiz/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/countryquiz/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/countryquiz/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/countryquiz/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/countryquiz/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/countryquiz/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/countryquiz/" hreflang="hr" lang="hr">Hrvatski</a> · <strong>Čeština</strong> · <a href="../../da/countryquiz/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/countryquiz/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/countryquiz/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/countryquiz/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/countryquiz/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/countryquiz/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/countryquiz/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/countryquiz/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/countryquiz/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/countryquiz/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/countryquiz/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/countryquiz/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/countryquiz/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/countryquiz/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/countryquiz/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/countryquiz/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/countryquiz/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/countryquiz/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/countryquiz/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/countryquiz/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/countryquiz/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/countryquiz/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </div>
+
+    <header class="hero">
+      <img class="hero-icon" src="../../assets/apps/countryquiz/icon.png" width="96" height="96" alt="Ikona aplikace Kvíz" />
+      <div class="hero-text">
+        <h1>Kvíz</h1>
+        <p class="lead">Zeměpisný kvíz o vlajkách a hlavních městech 193 zemí světa. Zdarma.</p>
+      </div>
+    </header>
+
+    <div class="cta">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.countryquiz&amp;hl=cs&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dcountryquiz-cs" rel="noopener" target="_blank">
+        <img src="../../assets/google-play-badge.png" width="168" height="50" alt="Stáhnout Kvíz: Vlajky a hlavní města z Google Play" />
+      </a>
+      <a class="store-badge amazon-badge" href="https://www.amazon.com/dp/B0HPPSVMN6" rel="noopener" target="_blank">
+        <img src="../../assets/amazon-appstore-badge.svg" width="150" height="40" alt="Kvíz: Vlajky a hlavní města – Amazon Appstore" />
+      </a>
+    </div>
+
+    <main>
+      <div class="shots" data-close="Zavřít" data-prev="Předchozí" data-next="Další">
+        <a class="shot" href="../../assets/apps/countryquiz/cs/shot-1-lg.webp" aria-label="Zvětšit snímek obrazovky">
+          <img src="../../assets/apps/countryquiz/cs/shot-1.webp" width="340" height="604" alt="Kvíz – hlavní nabídka" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/countryquiz/cs/shot-2-lg.webp" aria-label="Zvětšit snímek obrazovky">
+          <img src="../../assets/apps/countryquiz/cs/shot-2.webp" width="340" height="604" alt="Kvíz – otázka na vlajku" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/countryquiz/cs/shot-3-lg.webp" aria-label="Zvětšit snímek obrazovky">
+          <img src="../../assets/apps/countryquiz/cs/shot-3.webp" width="340" height="604" alt="Kvíz – vyhodnocení odpovědi" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/countryquiz/cs/shot-4-lg.webp" aria-label="Zvětšit snímek obrazovky">
+          <img src="../../assets/apps/countryquiz/cs/shot-4.webp" width="340" height="604" alt="Kvíz – kvíz dne" loading="lazy" decoding="async" />
+        </a>
+      </div>
+
+      <h2>O hře Kvíz</h2>
+      <p>Hrajte zeměpisný kvíz pro celý svět: kvíz o vlajkách a kvíz o hlavních městech v jedné aplikaci. Učte se z mapy a ze seznamu všech 193 zemí (všechny členské státy OSN), pět druhů otázek, deset v každém kole.</p>
+
+      <div class="features">
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🌍</span>Pět druhů otázek</h3>
+        <ul>
+          <li>Které zemi patří tato vlajka?</li>
+          <li>Jaké je hlavní město této země?</li>
+          <li>Hlavním městem které země je toto město?</li>
+          <li>Která země má více obyvatel?</li>
+          <li>Na jakém kontinentu leží tato země?</li>
+        </ul>
+        <p>Čipy v nabídce vám umožní vybrat přesně to, co chcete trénovat: vlajky, hlavní města, počet obyvatel, kontinenty – nebo všechno dohromady.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🎯</span>Čtyři úrovně obtížnosti</h3>
+        <ul>
+          <li>Snadná: jen světoznámé země</li>
+          <li>Střední: o krok dál do světa</li>
+          <li>Těžká: i méně známé země</li>
+          <li>Expert: všechno, s možnostmi ze stejné oblasti – sousední země, které vás opravdu zaskočí</li>
+        </ul>
+        <p>Čím vyšší úroveň, tím více mincí získáte za každou správnou odpověď.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">📅</span>Denní kvíz</h3>
+        <p>Deset otázek denně, pro všechny na světě stejné. Získejte medaili za 1 až 3 hvězdičky a budujte svou sérii: 3, 7, 30 nebo dokonce 100 dní v řadě!</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🗺️</span>Cesta kolem světa</h3>
+        <p>Cestujte světy po deseti úrovních: nejprve Evropa, Asie, Afrika, Severní Amerika, Jižní Amerika a Oceánie, poté smíšené světy z celé zeměkoule. V každém světě obtížnost stoupá od snadné po expertní, na 10. úrovni čeká truhla s pokladem a bonusové mince na milnících 10., 25., 50. a 100. úrovně.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">💡</span>Pomoc, když váháte</h3>
+        <p>Pomocí 50/50 vyřadíte dvě špatné odpovědi – stojí mince nebo krátkou reklamu. Přesto jste netrefili? Využijte druhou šanci a zkuste stejnou otázku znovu.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🪙</span>Mince a motivy</h3>
+        <p>Za každou správnou odpověď získáváte mince, za bezchybné kolo navíc bonus. Utrácejte je v obchodě za dvanáct motivů: Pastelový, Tmavý, Světlý, Les, Vesmír, Neon, Dřevo, Mramor a sezónní motivy Jaro, Léto, Vánoce a Halloween – a také styly konfet pro vaše vítězství. Jen kosmetické úpravy – žádné „pay-to-win“.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">📊</span>A další</h3>
+        <ul>
+          <li>27 úspěchů, od prvního kola po stodenní sérii</li>
+          <li>Statistiky s přesností podle druhu otázky a podle obtížnosti</li>
+          <li>Názvy zemí a hlavních měst v angličtině, nizozemštině, španělštině, němčině, francouzštině, portugalštině a italštině</li>
+          <li>Zvuková a hmatová odezva, obojí lze vypnout v nastavení</li>
+          <li>Volitelné připomenutí denního kvízu</li>
+          <li>Plně offline: ke hraní není potřeba internet ani účet</li>
+        </ul>
+      </section>
+      </div>
+
+      <p class="note">Hra je zdarma. Aplikace zobrazuje reklamy, které můžeš odstranit jedním volitelným nákupem; účet není potřeba.</p>
+
+      <h2>Často kladené otázky</h2>
+      <div class="faq">
+        <details>
+          <summary>Je Kvíz zdarma?</summary>
+          <p>Ano. Kvíz si můžeš zdarma stáhnout a hrát. Aplikace zobrazuje reklamy, které můžeš odstranit jedním volitelným nákupem v aplikaci.</p>
+        </details>
+        <details>
+          <summary>Funguje Kvíz offline?</summary>
+          <p>Ano. Kvíz funguje bez připojení k internetu, takže můžeš hrát v letadle, ve vlaku nebo kdekoli, kde není Wi-Fi.</p>
+        </details>
+        <details>
+          <summary>Potřebuju k hraní Kvíz účet?</summary>
+          <p>Ne. Žádná registrace ani přihlášení: otevři aplikaci a hraj. Tvé hry a nastavení zůstávají na tvém zařízení.</p>
+        </details>
+        <details>
+          <summary>Jak se hraje Kvíz?</summary>
+          <p>Hrajte zeměpisný kvíz pro celý svět: kvíz o vlajkách a kvíz o hlavních městech v jedné aplikaci. Učte se z mapy a ze seznamu všech 193 zemí (všechny členské státy OSN), pět druhů otázek, deset v každém kole.</p>
+        </details>
+        <details>
+          <summary>Je každý den nová výzva?</summary>
+          <p>Deset otázek denně, pro všechny na světě stejné. Získejte medaili za 1 až 3 hvězdičky a budujte svou sérii: 3, 7, 30 nebo dokonce 100 dní v řadě!</p>
+        </details>
+        <details>
+          <summary>Kde si můžu stáhnout Kvíz?</summary>
+          <p>Kvíz je k dispozici pro telefony a tablety s Androidem na Google Play. Použij tlačítko v horní části této stránky.</p>
+        </details>
+      </div>
+
+      <h2>Další hry, které se ti mohou líbit</h2>
+      <div class="card-grid">
+        <a class="card" href="../../cs/crossword/" data-cat="word">
+          <img class="card-icon" src="../../assets/apps/crossword/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Křížovka</h3>
+          <p>Klasická křížovka. Nekonečné hádanky a nová výzva každý den.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../cs/wordsearch/" data-cat="word">
+          <img class="card-icon" src="../../assets/apps/wordsearch/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Osmisměrka</h3>
+          <p>Klasická osmisměrka. Nekonečně hádanek a každý den nová výzva.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../cs/mergepuzzle/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/mergepuzzle/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>2048 Merge</h3>
+          <p>Posouvej a spojuj dlaždice až k 2048. Nekonečné hry a nová výzva každý den.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+      </div>
+
+      <h2>Právní informace</h2>
+      <p>Níže najdeš právní dokumenty, které se týkají hry Kvíz.</p>
+
+      <div class="doc-links">
+        <a href="../../countryquiz/privacy.html">Zásady ochrany osobních údajů (anglicky)</a>
+        <a href="../../countryquiz/terms.html">Podmínky používání (anglicky)</a>
+      </div>
+
+      <h2>Kontakt</h2>
+      <p>Dotazy, zpětná vazba nebo žádosti týkající se soukromí? Napiš na <a href="mailto:joostmuijsenberg.dev@gmail.com">joostmuijsenberg.dev@gmail.com</a>.</p>
+    </main>
+
+    <footer class="site">
+      <p>&copy; <span id="year">2026</span> Joost Muijsenberg. Hobby projekt, který tvořím ve volném čase. <a href="../../cs/">Všechny hry</a></p>
+      <nav class="lang-switch" aria-label="Jazyk"><a href="../../countryquiz/" hreflang="en" lang="en">English</a> · <a href="../../nl/countryquiz/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/countryquiz/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/countryquiz/" hreflang="es" lang="es">Español</a> · <a href="../../fr/countryquiz/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/countryquiz/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/countryquiz/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/countryquiz/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/countryquiz/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/countryquiz/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/countryquiz/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/countryquiz/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/countryquiz/" hreflang="hr" lang="hr">Hrvatski</a> · <strong>Čeština</strong> · <a href="../../da/countryquiz/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/countryquiz/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/countryquiz/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/countryquiz/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/countryquiz/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/countryquiz/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/countryquiz/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/countryquiz/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/countryquiz/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/countryquiz/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/countryquiz/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/countryquiz/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/countryquiz/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/countryquiz/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/countryquiz/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/countryquiz/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/countryquiz/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/countryquiz/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/countryquiz/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/countryquiz/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/countryquiz/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/countryquiz/" hreflang="fil" lang="fil">Filipino</a></nav>
+    </footer>
+  </div>
+  <div class="sticky-cta">
+    <img src="../../assets/apps/countryquiz/icon.png" width="40" height="40" alt="" />
+    <div class="sticky-text"><strong>Kvíz</strong><span>Zdarma na Google Play</span></div>
+    <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.countryquiz&amp;hl=cs&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dcountryquiz-cs-sticky" rel="noopener" target="_blank">Instalovat</a>
+  </div>
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>
