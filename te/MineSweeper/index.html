@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minesweeper – Android కోసం ఉచిత ఆఫ్‌లైన్ లాజిక్ గేమ్</title>
+  <meta name="description" content="ఉచిత ఆఫ్‌లైన్ క్లాసిక్ మైన్‌స్వీపర్. రోజువారీ సవాలుతో రెట్రో బాంబు ఆట. Androidలో ఉచితం, ఆఫ్‌లైన్‌లో కూడా పనిచేస్తుంది, ఖాతా అవసరం లేదు." />
+  <link rel="canonical" href="https://jooostt.github.io/te/MineSweeper/" />
+  <link rel="alternate" hreflang="en" href="https://jooostt.github.io/MineSweeper/" />
+  <link rel="alternate" hreflang="nl" href="https://jooostt.github.io/nl/MineSweeper/" />
+  <link rel="alternate" hreflang="de" href="https://jooostt.github.io/de/MineSweeper/" />
+  <link rel="alternate" hreflang="es" href="https://jooostt.github.io/es/MineSweeper/" />
+  <link rel="alternate" hreflang="fr" href="https://jooostt.github.io/fr/MineSweeper/" />
+  <link rel="alternate" hreflang="pt" href="https://jooostt.github.io/pt/MineSweeper/" />
+  <link rel="alternate" hreflang="it" href="https://jooostt.github.io/it/MineSweeper/" />
+  <link rel="alternate" hreflang="tr" href="https://jooostt.github.io/tr/MineSweeper/" />
+  <link rel="alternate" hreflang="pl" href="https://jooostt.github.io/pl/MineSweeper/" />
+  <link rel="alternate" hreflang="ro" href="https://jooostt.github.io/ro/MineSweeper/" />
+  <link rel="alternate" hreflang="ru" href="https://jooostt.github.io/ru/MineSweeper/" />
+  <link rel="alternate" hreflang="ca" href="https://jooostt.github.io/ca/MineSweeper/" />
+  <link rel="alternate" hreflang="hr" href="https://jooostt.github.io/hr/MineSweeper/" />
+  <link rel="alternate" hreflang="cs" href="https://jooostt.github.io/cs/MineSweeper/" />
+  <link rel="alternate" hreflang="da" href="https://jooostt.github.io/da/MineSweeper/" />
+  <link rel="alternate" hreflang="fi" href="https://jooostt.github.io/fi/MineSweeper/" />
+  <link rel="alternate" hreflang="nb" href="https://jooostt.github.io/nb/MineSweeper/" />
+  <link rel="alternate" hreflang="sv" href="https://jooostt.github.io/sv/MineSweeper/" />
+  <link rel="alternate" hreflang="id" href="https://jooostt.github.io/id/MineSweeper/" />
+  <link rel="alternate" hreflang="uk" href="https://jooostt.github.io/uk/MineSweeper/" />
+  <link rel="alternate" hreflang="sk" href="https://jooostt.github.io/sk/MineSweeper/" />
+  <link rel="alternate" hreflang="bg" href="https://jooostt.github.io/bg/MineSweeper/" />
+  <link rel="alternate" hreflang="bs" href="https://jooostt.github.io/bs/MineSweeper/" />
+  <link rel="alternate" hreflang="af" href="https://jooostt.github.io/af/MineSweeper/" />
+  <link rel="alternate" hreflang="el" href="https://jooostt.github.io/el/MineSweeper/" />
+  <link rel="alternate" hreflang="et" href="https://jooostt.github.io/et/MineSweeper/" />
+  <link rel="alternate" hreflang="hu" href="https://jooostt.github.io/hu/MineSweeper/" />
+  <link rel="alternate" hreflang="lt" href="https://jooostt.github.io/lt/MineSweeper/" />
+  <link rel="alternate" hreflang="lv" href="https://jooostt.github.io/lv/MineSweeper/" />
+  <link rel="alternate" hreflang="mk" href="https://jooostt.github.io/mk/MineSweeper/" />
+  <link rel="alternate" hreflang="sl" href="https://jooostt.github.io/sl/MineSweeper/" />
+  <link rel="alternate" hreflang="sq" href="https://jooostt.github.io/sq/MineSweeper/" />
+  <link rel="alternate" hreflang="sr" href="https://jooostt.github.io/sr/MineSweeper/" />
+  <link rel="alternate" hreflang="vi" href="https://jooostt.github.io/vi/MineSweeper/" />
+  <link rel="alternate" hreflang="ms" href="https://jooostt.github.io/ms/MineSweeper/" />
+  <link rel="alternate" hreflang="fil" href="https://jooostt.github.io/fil/MineSweeper/" />
+  <link rel="alternate" hreflang="hi" href="https://jooostt.github.io/hi/MineSweeper/" />
+  <link rel="alternate" hreflang="zh" href="https://jooostt.github.io/zh/MineSweeper/" />
+  <link rel="alternate" hreflang="ja" href="https://jooostt.github.io/ja/MineSweeper/" />
+  <link rel="alternate" hreflang="ko" href="https://jooostt.github.io/ko/MineSweeper/" />
+  <link rel="alternate" hreflang="th" href="https://jooostt.github.io/th/MineSweeper/" />
+  <link rel="alternate" hreflang="sw" href="https://jooostt.github.io/sw/MineSweeper/" />
+  <link rel="alternate" hreflang="az" href="https://jooostt.github.io/az/MineSweeper/" />
+  <link rel="alternate" hreflang="uz" href="https://jooostt.github.io/uz/MineSweeper/" />
+  <link rel="alternate" hreflang="kk" href="https://jooostt.github.io/kk/MineSweeper/" />
+  <link rel="alternate" hreflang="ar" href="https://jooostt.github.io/ar/MineSweeper/" />
+  <link rel="alternate" hreflang="ur" href="https://jooostt.github.io/ur/MineSweeper/" />
+  <link rel="alternate" hreflang="fa" href="https://jooostt.github.io/fa/MineSweeper/" />
+  <link rel="alternate" hreflang="bn" href="https://jooostt.github.io/bn/MineSweeper/" />
+  <link rel="alternate" hreflang="ta" href="https://jooostt.github.io/ta/MineSweeper/" />
+  <link rel="alternate" hreflang="te" href="https://jooostt.github.io/te/MineSweeper/" />
+  <link rel="alternate" hreflang="mr" href="https://jooostt.github.io/mr/MineSweeper/" />
+  <link rel="alternate" hreflang="x-default" href="https://jooostt.github.io/MineSweeper/" />
+  <meta name="author" content="Joost Muijsenberg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Joost Muijsenberg" />
+  <meta property="og:title" content="Minesweeper – Android కోసం ఉచిత ఆఫ్‌లైన్ లాజిక్ గేమ్" />
+  <meta property="og:description" content="ఉచిత ఆఫ్‌లైన్ క్లాసిక్ మైన్‌స్వీపర్. రోజువారీ సవాలుతో రెట్రో బాంబు ఆట. Androidలో ఉచితం, ఆఫ్‌లైన్‌లో కూడా పనిచేస్తుంది, ఖాతా అవసరం లేదు." />
+  <meta property="og:url" content="https://jooostt.github.io/te/MineSweeper/" />
+  <meta property="og:image" content="https://jooostt.github.io/assets/apps/MineSweeper/te/og.jpg" />
+  <meta property="og:locale" content="te_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Minesweeper – Android కోసం ఉచిత ఆఫ్‌లైన్ లాజిక్ గేమ్" />
+  <meta name="twitter:description" content="ఉచిత ఆఫ్‌లైన్ క్లాసిక్ మైన్‌స్వీపర్. రోజువారీ సవాలుతో రెట్రో బాంబు ఆట. Androidలో ఉచితం, ఆఫ్‌లైన్‌లో కూడా పనిచేస్తుంది, ఖాతా అవసరం లేదు." />
+  <meta name="twitter:image" content="https://jooostt.github.io/assets/apps/MineSweeper/te/og.jpg" />
+  <meta name="theme-color" content="#3557e8" />
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../assets/style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Minesweeper - క్లాసిక్ పజిల్",
+  "alternateName": "Minesweeper",
+  "description": "ఉచిత ఆఫ్‌లైన్ క్లాసిక్ మైన్‌స్వీపర్. రోజువారీ సవాలుతో రెట్రో బాంబు ఆట.",
+  "url": "https://jooostt.github.io/te/MineSweeper/",
+  "image": "https://jooostt.github.io/assets/apps/MineSweeper/te/og.jpg",
+  "screenshot": [
+    "https://jooostt.github.io/assets/apps/MineSweeper/te/shot-1.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/te/shot-2.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/te/shot-3.webp",
+    "https://jooostt.github.io/assets/apps/MineSweeper/te/shot-4.webp"
+  ],
+  "inLanguage": "te",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Joost Muijsenberg",
+    "url": "https://jooostt.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "installUrl": [
+    "https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper",
+    "https://www.amazon.com/dp/B0HPPX8NZK"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "గేమ్‌లు",
+      "item": "https://jooostt.github.io/te/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Minesweeper",
+      "item": "https://jooostt.github.io/te/MineSweeper/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Minesweeper ఉచితమేనా?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "అవును. Minesweeperను ఉచితంగా డౌన్‌లోడ్ చేసుకుని ఆడవచ్చు. యాప్‌లో ప్రకటనలు కనిపిస్తాయి; కావాలనుకుంటే యాప్‌లో ఒక్క ఐచ్ఛిక కొనుగోలుతో వాటిని తొలగించవచ్చు."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minesweeper ఆఫ్‌లైన్‌లో పనిచేస్తుందా?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "అవును. Minesweeper ఇంటర్నెట్ కనెక్షన్ లేకుండానే పనిచేస్తుంది, కాబట్టి విమానంలో, రైలులో, వై-ఫై లేని ఎక్కడైనా ఆడుకోవచ్చు."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minesweeper ఆడటానికి ఖాతా కావాలా?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "అవసరం లేదు. సైన్ అప్ గానీ లాగిన్ గానీ లేదు: యాప్ తెరిచి వెంటనే ఆడండి. మీ ఆటలు, సెట్టింగ్‌లు మీ సొంత ఫోన్‌లోనే ఉంటాయి."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minesweeper ఎలా ఆడాలి?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ప్రతి మందుపాతర క్షేత్రం కొత్తగా తయారవుతుంది, మీ మొదటి స్పర్శ ఎప్పుడూ సురక్షితం. గడిని తెరవడానికి తాకండి, జెండా ఉంచడానికి ఎక్కువసేపు నొక్కండి. మందుపాతరపై పడ్డారా? అది ఒక ప్రాణం తీసుకుంటుంది; మూడు మందుపాతరలు ఆటను ముగిస్తాయి."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ప్రతిరోజూ కొత్త సవాల్ ఉంటుందా?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ప్రతిరోజూ ఒక ప్రత్యేక మందుపాతర క్షేత్రం. 1 నుంచి 5 నక్షత్రాల పతకం సంపాదించండి, వరుసను పెంచుకోండి: వరుసగా 3, 7, 30 లేదా 100 రోజులు కూడా!"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minesweeperను ఎక్కడ డౌన్‌లోడ్ చేసుకోవచ్చు?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Minesweeper Android ఫోన్‌లు, టాబ్లెట్‌ల కోసం Google Playలో అందుబాటులో ఉంది. ఈ పేజీ పైన ఉన్న బటన్‌ను ఉపయోగించండి."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="app-page has-sticky" style="--app: #6fb33a">
+  <div class="container">
+    <div class="topbar">
+      <nav class="crumbs"><a href="../../te/">గేమ్‌లు</a> &nbsp;/&nbsp; Minesweeper</nav>
+      <nav class="lang-switch" aria-label="భాష"><a href="../../MineSweeper/" hreflang="en" lang="en">English</a> · <a href="../../nl/MineSweeper/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/MineSweeper/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/MineSweeper/" hreflang="es" lang="es">Español</a> · <a href="../../fr/MineSweeper/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/MineSweeper/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/MineSweeper/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/MineSweeper/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/MineSweeper/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/MineSweeper/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/MineSweeper/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/MineSweeper/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/MineSweeper/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/MineSweeper/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/MineSweeper/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/MineSweeper/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/MineSweeper/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/MineSweeper/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/MineSweeper/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/MineSweeper/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/MineSweeper/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/MineSweeper/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/MineSweeper/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/MineSweeper/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/MineSweeper/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/MineSweeper/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/MineSweeper/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/MineSweeper/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/MineSweeper/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/MineSweeper/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/MineSweeper/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/MineSweeper/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/MineSweeper/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/MineSweeper/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/MineSweeper/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/MineSweeper/" hreflang="fil" lang="fil">Filipino</a> · <a href="../../hi/MineSweeper/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="../../zh/MineSweeper/" hreflang="zh" lang="zh">简体中文</a> · <a href="../../ja/MineSweeper/" hreflang="ja" lang="ja">日本語</a> · <a href="../../ko/MineSweeper/" hreflang="ko" lang="ko">한국어</a> · <a href="../../th/MineSweeper/" hreflang="th" lang="th">ไทย</a> · <a href="../../sw/MineSweeper/" hreflang="sw" lang="sw">Kiswahili</a> · <a href="../../az/MineSweeper/" hreflang="az" lang="az">Azərbaycanca</a> · <a href="../../uz/MineSweeper/" hreflang="uz" lang="uz">O'zbekcha</a> · <a href="../../kk/MineSweeper/" hreflang="kk" lang="kk">Қазақша</a> · <a href="../../ar/MineSweeper/" hreflang="ar" lang="ar">العربية</a> · <a href="../../ur/MineSweeper/" hreflang="ur" lang="ur">اردو</a> · <a href="../../fa/MineSweeper/" hreflang="fa" lang="fa">فارسی</a> · <a href="../../bn/MineSweeper/" hreflang="bn" lang="bn">বাংলা</a> · <a href="../../ta/MineSweeper/" hreflang="ta" lang="ta">தமிழ்</a> · <strong>తెలుగు</strong> · <a href="../../mr/MineSweeper/" hreflang="mr" lang="mr">मराठी</a></nav>
+    </div>
+
+    <header class="hero">
+      <img class="hero-icon" src="../../assets/apps/MineSweeper/icon.png" width="96" height="96" alt="Minesweeper యాప్ ఐకాన్" />
+      <div class="hero-text">
+        <h1>Minesweeper</h1>
+        <p class="lead">ఉచిత ఆఫ్‌లైన్ క్లాసిక్ మైన్‌స్వీపర్. రోజువారీ సవాలుతో రెట్రో బాంబు ఆట.</p>
+      </div>
+    </header>
+
+    <div class="cta">
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper&amp;hl=te&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3DMineSweeper-te" rel="noopener" target="_blank">
+        <img src="../../assets/google-play-badge.png" width="168" height="50" alt="Minesweeper - క్లాసిక్ పజిల్ను Google Playలో పొందండి" />
+      </a>
+      <a class="store-badge amazon-badge" href="https://www.amazon.com/dp/B0HPPX8NZK" rel="noopener" target="_blank">
+        <img src="../../assets/amazon-appstore-badge.svg" width="150" height="40" alt="Minesweeper - క్లాసిక్ పజిల్ – Amazon Appstore" />
+      </a>
+    </div>
+
+    <main>
+      <div class="shots" data-close="మూసివేయి" data-prev="మునుపటిది" data-next="తరువాతది">
+        <a class="shot" href="../../assets/apps/MineSweeper/te/shot-1-lg.webp" aria-label="స్క్రీన్‌షాట్‌ను పెద్దది చేయండి">
+          <img src="../../assets/apps/MineSweeper/te/shot-1.webp" width="340" height="604" alt="Minesweeper – ప్రధాన మెనూ" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/te/shot-2-lg.webp" aria-label="స్క్రీన్‌షాట్‌ను పెద్దది చేయండి">
+          <img src="../../assets/apps/MineSweeper/te/shot-2.webp" width="340" height="604" alt="Minesweeper – ఆట జరుగుతున్నప్పుడు" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/te/shot-3-lg.webp" aria-label="స్క్రీన్‌షాట్‌ను పెద్దది చేయండి">
+          <img src="../../assets/apps/MineSweeper/te/shot-3.webp" width="340" height="604" alt="Minesweeper – రోజువారీ పజిల్" loading="lazy" decoding="async" />
+        </a>
+        <a class="shot" href="../../assets/apps/MineSweeper/te/shot-4-lg.webp" aria-label="స్క్రీన్‌షాట్‌ను పెద్దది చేయండి">
+          <img src="../../assets/apps/MineSweeper/te/shot-4.webp" width="340" height="604" alt="Minesweeper – థీమ్‌ల షాప్" loading="lazy" decoding="async" />
+        </a>
+      </div>
+
+      <h2>Minesweeper గురించి</h2>
+      <p>Minesweeper ఆడండి — క్లాసిక్ ఎడిషన్: మందుపాతరపై పడకుండా సురక్షితమైన ప్రతి గడిని తెరవండి. సంఖ్యలు పక్క గడుల్లో ఎన్ని మందుపాతరలు దాగి ఉన్నాయో చెబుతాయి. అంతులేని మందుపాతర క్షేత్రాలు, రోజువారీ సవాలుతో కూడిన తర్కం ఆట, పూర్తిగా ఆఫ్‌లైన్‌లో.</p>
+
+      <div class="features">
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">💣</span>ఎలా ఆడాలి</h3>
+        <p>ప్రతి మందుపాతర క్షేత్రం కొత్తగా తయారవుతుంది, మీ మొదటి స్పర్శ ఎప్పుడూ సురక్షితం. గడిని తెరవడానికి తాకండి, జెండా ఉంచడానికి ఎక్కువసేపు నొక్కండి. మందుపాతరపై పడ్డారా? అది ఒక ప్రాణం తీసుకుంటుంది; మూడు మందుపాతరలు ఆటను ముగిస్తాయి.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🎯</span>నాలుగు కఠినత స్థాయిలు</h3>
+        <ul>
+          <li>సులభం: తక్కువ మందుపాతరలతో చిన్న బోర్డు, చిన్న విరామానికి సరైనది</li>
+          <li>మధ్యస్థం: క్లాసిక్ మైన్‌స్వీపర్</li>
+          <li>కఠినం: ఎక్కువ మందుపాతరలతో పెద్ద బోర్డు</li>
+          <li>నిపుణుడు: నిజమైన స్వీపర్ కోసం</li>
+        </ul>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🗺️</span>సాహస మోడ్</h3>
+        <p>అంకెలతో కూడిన వందలాది లెవల్స్ ఆడండి, అవి క్రమంగా కఠినమవుతాయి. రంగురంగుల ప్రపంచాల్లో ప్రయాణించండి, ప్రతి లెవల్‌లో పతకం సంపాదించండి, దారిలో మైలురాయి బహుమతులు అందుకోండి.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">📅</span>రోజువారీ పజిల్</h3>
+        <p>ప్రతిరోజూ ఒక ప్రత్యేక మందుపాతర క్షేత్రం. 1 నుంచి 5 నక్షత్రాల పతకం సంపాదించండి, వరుసను పెంచుకోండి: వరుసగా 3, 7, 30 లేదా 100 రోజులు కూడా!</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🪙</span>నాణేలు మరియు థీమ్‌లు</h3>
+        <p>పూర్తి చేసే ప్రతి ఆటకు నాణేలు సంపాదించి, వాటిని సూచనలకు లేదా కొత్త రూపాలకు వాడండి: పొలం, రాత్రి, క్లాసిక్, ఎడారి, సముద్రం, మభ్యపెట్టే రంగులు, నియాన్, పాలరాయి, వసంతం, వేసవి, క్రిస్మస్ మరియు హాలోవీన్. అలంకరణ మాత్రమే — డబ్బుతో గెలుపు లేదు.</p>
+      </section>
+      <section class="feature">
+        <h3><span class="feature-emoji" aria-hidden="true">🏅</span>ఇంకా మరెన్నో</h3>
+        <ul>
+          <li>నాణేలతో సహాయం</li>
+          <li>మీ కోసం మూడు మందుపాతరలకు జెండాలు పెట్టే మందుపాతర స్కానర్</li>
+          <li>23 సాధనలు, మీ మొదటి బోర్డు నుంచి వందరోజుల వరుస వరకు</li>
+          <li>వివరణాత్మక గణాంకాలు: అత్యంత వేగవంతమైన సమయం, తప్పులేని ఆటలు ఇంకా మరిన్ని</li>
+          <li>ప్రశాంత మోడ్: ప్రాణాలు లేవు, హాయిగా మందుపాతరలు వెతకడమే</li>
+          <li>శబ్దం మరియు కంపన ఫీడ్‌బ్యాక్ (సెట్టింగ్‌లలో ఆఫ్ చేయవచ్చు)</li>
+          <li>ఇంగ్లీష్, డచ్, స్పానిష్, జర్మన్, ఫ్రెంచ్, పోర్చుగీస్, టర్కిష్, ఇటాలియన్, పోలిష్ మరియు రొమేనియన్ భాషల్లో అందుబాటులో ఉంది</li>
+        </ul>
+      </section>
+      </div>
+
+      <p class="note">ఉచితంగా ఆడవచ్చు. యాప్‌లో ప్రకటనలు కనిపిస్తాయి; కావాలనుకుంటే ఒక్క కొనుగోలుతో వాటిని తొలగించవచ్చు. ఖాతా అవసరం లేదు.</p>
+
+      <h2>తరచుగా అడిగే ప్రశ్నలు</h2>
+      <div class="faq">
+        <details>
+          <summary>Minesweeper ఉచితమేనా?</summary>
+          <p>అవును. Minesweeperను ఉచితంగా డౌన్‌లోడ్ చేసుకుని ఆడవచ్చు. యాప్‌లో ప్రకటనలు కనిపిస్తాయి; కావాలనుకుంటే యాప్‌లో ఒక్క ఐచ్ఛిక కొనుగోలుతో వాటిని తొలగించవచ్చు.</p>
+        </details>
+        <details>
+          <summary>Minesweeper ఆఫ్‌లైన్‌లో పనిచేస్తుందా?</summary>
+          <p>అవును. Minesweeper ఇంటర్నెట్ కనెక్షన్ లేకుండానే పనిచేస్తుంది, కాబట్టి విమానంలో, రైలులో, వై-ఫై లేని ఎక్కడైనా ఆడుకోవచ్చు.</p>
+        </details>
+        <details>
+          <summary>Minesweeper ఆడటానికి ఖాతా కావాలా?</summary>
+          <p>అవసరం లేదు. సైన్ అప్ గానీ లాగిన్ గానీ లేదు: యాప్ తెరిచి వెంటనే ఆడండి. మీ ఆటలు, సెట్టింగ్‌లు మీ సొంత ఫోన్‌లోనే ఉంటాయి.</p>
+        </details>
+        <details>
+          <summary>Minesweeper ఎలా ఆడాలి?</summary>
+          <p>ప్రతి మందుపాతర క్షేత్రం కొత్తగా తయారవుతుంది, మీ మొదటి స్పర్శ ఎప్పుడూ సురక్షితం. గడిని తెరవడానికి తాకండి, జెండా ఉంచడానికి ఎక్కువసేపు నొక్కండి. మందుపాతరపై పడ్డారా? అది ఒక ప్రాణం తీసుకుంటుంది; మూడు మందుపాతరలు ఆటను ముగిస్తాయి.</p>
+        </details>
+        <details>
+          <summary>ప్రతిరోజూ కొత్త సవాల్ ఉంటుందా?</summary>
+          <p>ప్రతిరోజూ ఒక ప్రత్యేక మందుపాతర క్షేత్రం. 1 నుంచి 5 నక్షత్రాల పతకం సంపాదించండి, వరుసను పెంచుకోండి: వరుసగా 3, 7, 30 లేదా 100 రోజులు కూడా!</p>
+        </details>
+        <details>
+          <summary>Minesweeperను ఎక్కడ డౌన్‌లోడ్ చేసుకోవచ్చు?</summary>
+          <p>Minesweeper Android ఫోన్‌లు, టాబ్లెట్‌ల కోసం Google Playలో అందుబాటులో ఉంది. ఈ పేజీ పైన ఉన్న బటన్‌ను ఉపయోగించండి.</p>
+        </details>
+      </div>
+
+      <h2>మీకు నచ్చే మరిన్ని గేమ్‌లు</h2>
+      <div class="card-grid">
+        <a class="card" href="../../te/sudoku/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/sudoku/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Sudoku Offline</h3>
+          <p>ఆఫ్‌లైన్ సుడోకు ఆటలు, వైఫై అవసరం లేదు. కొత్త రోజువారీ పజిల్, సులభం నుంచి కఠినం.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../te/nonogram/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/nonogram/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Nonogram</h3>
+          <p>గ్రిడ్లర్స్ అని కూడా పిలిచే నోనోగ్రామ్ పజిల్స్. రోజూ కొత్త చిత్రం, ఆఫ్‌లైన్.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+        <a class="card" href="../../te/blockpuzzle/" data-cat="puzzle">
+          <img class="card-icon" src="../../assets/apps/blockpuzzle/icon.png" width="64" height="64" alt="" loading="lazy" />
+          <h3>Block Puzzle</h3>
+          <p>ప్రశాంత మోడ్‌తో ఉచిత క్లాసిక్ బ్లాక్ పజిల్. బోర్డు నింపండి, రోజువారీ పజిల్.</p>
+          <span class="tag">Google Play</span> <span class="tag">Amazon Appstore</span>
+        </a>
+      </div>
+
+      <h2>చట్టపరమైన సమాచారం</h2>
+      <p>Minesweeperకు వర్తించే చట్టపరమైన పత్రాలు కింద ఉన్నాయి.</p>
+
+      <div class="doc-links">
+        <a href="../../MineSweeper/privacy.html">గోప్యతా విధానం (ఇంగ్లీష్‌లో)</a>
+        <a href="../../MineSweeper/terms.html">సేవా నిబంధనలు (ఇంగ్లీష్‌లో)</a>
+      </div>
+
+      <h2>సంప్రదించండి</h2>
+      <p>ప్రశ్నలు, సూచనలు లేదా గోప్యతా అభ్యర్థనలు ఉంటే <a href="mailto:joostmuijsenberg.dev@gmail.com">joostmuijsenberg.dev@gmail.com</a> కు రాయండి.</p>
+    </main>
+
+    <footer class="site">
+      <p>&copy; <span id="year">2026</span> Joost Muijsenberg. ఖాళీ సమయంలో హాబీగా చేసిన ప్రాజెక్ట్. <a href="../../te/">అన్ని గేమ్‌లు</a></p>
+      <nav class="lang-switch" aria-label="భాష"><a href="../../MineSweeper/" hreflang="en" lang="en">English</a> · <a href="../../nl/MineSweeper/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../../de/MineSweeper/" hreflang="de" lang="de">Deutsch</a> · <a href="../../es/MineSweeper/" hreflang="es" lang="es">Español</a> · <a href="../../fr/MineSweeper/" hreflang="fr" lang="fr">Français</a> · <a href="../../pt/MineSweeper/" hreflang="pt" lang="pt">Português</a> · <a href="../../it/MineSweeper/" hreflang="it" lang="it">Italiano</a> · <a href="../../tr/MineSweeper/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../../pl/MineSweeper/" hreflang="pl" lang="pl">Polski</a> · <a href="../../ro/MineSweeper/" hreflang="ro" lang="ro">Română</a> · <a href="../../ru/MineSweeper/" hreflang="ru" lang="ru">Русский</a> · <a href="../../ca/MineSweeper/" hreflang="ca" lang="ca">Català</a> · <a href="../../hr/MineSweeper/" hreflang="hr" lang="hr">Hrvatski</a> · <a href="../../cs/MineSweeper/" hreflang="cs" lang="cs">Čeština</a> · <a href="../../da/MineSweeper/" hreflang="da" lang="da">Dansk</a> · <a href="../../fi/MineSweeper/" hreflang="fi" lang="fi">Suomi</a> · <a href="../../nb/MineSweeper/" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../../sv/MineSweeper/" hreflang="sv" lang="sv">Svenska</a> · <a href="../../id/MineSweeper/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../../uk/MineSweeper/" hreflang="uk" lang="uk">Українська</a> · <a href="../../sk/MineSweeper/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="../../bg/MineSweeper/" hreflang="bg" lang="bg">Български</a> · <a href="../../bs/MineSweeper/" hreflang="bs" lang="bs">Bosanski</a> · <a href="../../af/MineSweeper/" hreflang="af" lang="af">Afrikaans</a> · <a href="../../el/MineSweeper/" hreflang="el" lang="el">Ελληνικά</a> · <a href="../../et/MineSweeper/" hreflang="et" lang="et">Eesti</a> · <a href="../../hu/MineSweeper/" hreflang="hu" lang="hu">Magyar</a> · <a href="../../lt/MineSweeper/" hreflang="lt" lang="lt">Lietuvių</a> · <a href="../../lv/MineSweeper/" hreflang="lv" lang="lv">Latviešu</a> · <a href="../../mk/MineSweeper/" hreflang="mk" lang="mk">Македонски</a> · <a href="../../sl/MineSweeper/" hreflang="sl" lang="sl">Slovenščina</a> · <a href="../../sq/MineSweeper/" hreflang="sq" lang="sq">Shqip</a> · <a href="../../sr/MineSweeper/" hreflang="sr" lang="sr">Српски</a> · <a href="../../vi/MineSweeper/" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../../ms/MineSweeper/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../../fil/MineSweeper/" hreflang="fil" lang="fil">Filipino</a> · <a href="../../hi/MineSweeper/" hreflang="hi" lang="hi">हिन्दी</a> · <a href="../../zh/MineSweeper/" hreflang="zh" lang="zh">简体中文</a> · <a href="../../ja/MineSweeper/" hreflang="ja" lang="ja">日本語</a> · <a href="../../ko/MineSweeper/" hreflang="ko" lang="ko">한국어</a> · <a href="../../th/MineSweeper/" hreflang="th" lang="th">ไทย</a> · <a href="../../sw/MineSweeper/" hreflang="sw" lang="sw">Kiswahili</a> · <a href="../../az/MineSweeper/" hreflang="az" lang="az">Azərbaycanca</a> · <a href="../../uz/MineSweeper/" hreflang="uz" lang="uz">O'zbekcha</a> · <a href="../../kk/MineSweeper/" hreflang="kk" lang="kk">Қазақша</a> · <a href="../../ar/MineSweeper/" hreflang="ar" lang="ar">العربية</a> · <a href="../../ur/MineSweeper/" hreflang="ur" lang="ur">اردو</a> · <a href="../../fa/MineSweeper/" hreflang="fa" lang="fa">فارسی</a> · <a href="../../bn/MineSweeper/" hreflang="bn" lang="bn">বাংলা</a> · <a href="../../ta/MineSweeper/" hreflang="ta" lang="ta">தமிழ்</a> · <strong>తెలుగు</strong> · <a href="../../mr/MineSweeper/" hreflang="mr" lang="mr">मराठी</a></nav>
+    </footer>
+  </div>
+  <div class="sticky-cta">
+    <img src="../../assets/apps/MineSweeper/icon.png" width="40" height="40" alt="" />
+    <div class="sticky-text"><strong>Minesweeper</strong><span>Google Playలో ఉచితం</span></div>
+    <a class="sticky-btn" href="https://play.google.com/store/apps/details?id=com.joostmuijsenberg.minesweeper&amp;hl=te&amp;referrer=utm_source%3Djooostt.github.io%26utm_medium%3Dwebsite%26utm_campaign%3DMineSweeper-te-sticky" rel="noopener" target="_blank">ఇన్‌స్టాల్ చేయండి</a>
+  </div>
+  <script src="../../assets/site.js" defer></script>
+</body>
+</html>

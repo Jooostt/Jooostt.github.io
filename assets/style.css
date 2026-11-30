@@ -937,3 +937,15 @@ footer.site .lang-switch { margin-top: 8px; }
 .featured-actions .amazon-badge img { height: 41px; }
 
 .card .tag { margin-right: 4px; }
+
+/* ---------- Rechts-naar-links (ar, ur, fa): alleen wat afhangt van links/rechts ---------- */
+
+[dir="rtl"] ul { padding-left: 0; padding-right: 1.25rem; }
+[dir="rtl"] .feature ul { padding-left: 0; padding-right: 1.1rem; }
+[dir="rtl"] .app-page header.hero::before { left: auto; right: 22px; }
+[dir="rtl"] .app-page main h2 { padding-left: 0; padding-right: 14px; }
+[dir="rtl"] .app-page main h2::before { left: auto; right: 0; }
+[dir="rtl"] .card .tag { margin-right: 0; margin-left: 4px; }
+[dir="rtl"] .lightbox .lb-prev { left: auto; right: 12px; }
+[dir="rtl"] .lightbox .lb-next { right: auto; left: 12px; }
+[dir="rtl"] .lightbox .lb-close { right: auto; left: 16px; }
