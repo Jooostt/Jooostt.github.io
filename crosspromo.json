@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-14",
+  "updated": "2026-12-12",
   "apps": [
     {
       "id": "com.joostmuijsenberg.wordconnect",
@@ -944,6 +944,156 @@
         "uk": "Гортайте факти, без інтернету",
         "vi": "Lướt sự thật thú vị, offline",
         "zh": "滑动看冷知识，无需联网"
+      }
+    },
+    {
+      "id": "com.joostmuijsenberg.aquarium",
+      "title": "Idle Aquarium",
+      "icon": "https://jooostt.github.io/assets/apps/aquarium/icon.png",
+      "tags": [
+        "idle",
+        "relax"
+      ],
+      "weight": 60,
+      "active": true,
+      "pitch": {
+        "en": "Build a calm aquarium, fish by fish",
+        "nl": "Bouw rustig je eigen aquarium",
+        "de": "Baue dein ruhiges Aquarium",
+        "fr": "Construis ton aquarium apaisant",
+        "es": "Crea tu acuario tranquilo",
+        "pt": "Monte seu aquário relaxante",
+        "it": "Costruisci il tuo acquario zen",
+        "pl": "Zbuduj swoje spokojne akwarium",
+        "tr": "Sakin akvaryumunu kur",
+        "ro": "Construiește-ți acvariul liniștit",
+        "ru": "Создайте свой уютный аквариум",
+        "id": "Bangun akuarium yang menenangkan"
+      }
+    },
+    {
+      "id": "com.joostmuijsenberg.butterflygarden",
+      "title": "Butterfly Garden",
+      "icon": "https://jooostt.github.io/assets/apps/butterfly-garden/icon.png",
+      "tags": [
+        "idle",
+        "relax"
+      ],
+      "weight": 60,
+      "active": true,
+      "pitch": {
+        "en": "Grow a garden full of butterflies",
+        "nl": "Kweek een tuin vol vlinders",
+        "de": "Züchte einen Garten voller Schmetterlinge",
+        "fr": "Fais fleurir un jardin de papillons",
+        "es": "Cultiva un jardín lleno de mariposas",
+        "pt": "Cultive um jardim cheio de borboletas",
+        "it": "Coltiva un giardino di farfalle",
+        "pl": "Wyhoduj ogród pełen motyli",
+        "tr": "Kelebek dolu bir bahçe yetiştir",
+        "ro": "Crește o grădină plină de fluturi",
+        "ru": "Вырастите сад, полный бабочек",
+        "id": "Tumbuhkan taman penuh kupu-kupu"
+      }
+    },
+    {
+      "id": "com.joostmuijsenberg.patience",
+      "title": "Large Print Solitaire",
+      "icon": "https://jooostt.github.io/assets/apps/patience/icon.png",
+      "tags": [
+        "cards",
+        "relax"
+      ],
+      "weight": 70,
+      "active": true,
+      "pitch": {
+        "en": "Classic solitaire, clear and calm",
+        "nl": "Klassieke patience, groot en overzichtelijk",
+        "de": "Klassisches Solitaire, groß und klar",
+        "fr": "Solitaire classique, clair et calme",
+        "es": "Solitario clásico, grande y claro",
+        "pt": "Paciência clássica, grande e clara",
+        "it": "Solitario classico, grande e chiaro",
+        "pl": "Klasyczny pasjans, duży i czytelny",
+        "tr": "Klasik solitaire, büyük ve net",
+        "ro": "Solitaire clasic, mare și clar",
+        "ru": "Классический пасьянс, крупный и ясный",
+        "id": "Solitaire klasik, besar dan jelas"
+      }
+    },
+    {
+      "id": "com.joostmuijsenberg.pesten",
+      "title": "Pesten",
+      "icon": "https://jooostt.github.io/assets/apps/pesten/icon.png",
+      "tags": [
+        "cards",
+        "party"
+      ],
+      "weight": 70,
+      "active": true,
+      "pitch": {
+        "en": "Pesten, the classic card game",
+        "nl": "Pesten, het klassieke kaartspel",
+        "de": "Pesten, das klassische Kartenspiel",
+        "fr": "Pesten, le jeu de cartes classique",
+        "es": "Pesten, el clásico juego de cartas",
+        "pt": "Pesten, o clássico jogo de cartas",
+        "it": "Pesten, il classico gioco di carte",
+        "pl": "Pesten, klasyczna gra karciana",
+        "tr": "Pesten, klasik kart oyunu",
+        "ro": "Pesten, jocul clasic de cărți",
+        "ru": "Pesten — классическая карточная игра",
+        "id": "Pesten, permainan kartu klasik"
+      }
+    },
+    {
+      "id": "com.joostmuijsenberg.dailygrid",
+      "title": "Daily Grid",
+      "icon": "https://jooostt.github.io/assets/apps/daily-grid/icon.png",
+      "tags": [
+        "logic",
+        "puzzle"
+      ],
+      "weight": 60,
+      "active": true,
+      "pitch": {
+        "en": "A fresh grid puzzle every day",
+        "nl": "Elke dag een nieuwe rasterpuzzel",
+        "de": "Jeden Tag ein neues Rätselgitter",
+        "fr": "Une nouvelle grille chaque jour",
+        "es": "Un nuevo puzle de cuadrícula cada día",
+        "pt": "Um novo quebra-cabeça de grade por dia",
+        "it": "Ogni giorno una nuova griglia",
+        "pl": "Codziennie nowa łamigłówka",
+        "tr": "Her gün yeni bir ızgara bulmacası",
+        "ro": "În fiecare zi o nouă grilă",
+        "ru": "Каждый день новая головоломка-сетка",
+        "id": "Teka-teki grid baru setiap hari"
+      }
+    },
+    {
+      "id": "com.joostmuijsenberg.forbiddenwords",
+      "title": "Forbidden Words",
+      "icon": "https://jooostt.github.io/assets/apps/forbidden-words/icon.png",
+      "tags": [
+        "party",
+        "word"
+      ],
+      "weight": 90,
+      "active": true,
+      "pitch": {
+        "en": "Explain the word without the taboo ones",
+        "nl": "Leg het woord uit zonder de taboewoorden",
+        "de": "Erkläre das Wort ohne die Tabuwörter",
+        "fr": "Fais deviner le mot sans les mots interdits",
+        "es": "Explica la palabra sin decir las prohibidas",
+        "pt": "Explique a palavra sem dizer as proibidas",
+        "it": "Spiega la parola senza dire quelle vietate",
+        "pl": "Wyjaśnij hasło bez zakazanych słów",
+        "tr": "Yasak kelimeleri söylemeden anlat",
+        "ro": "Explică cuvântul fără cuvintele interzise",
+        "ru": "Объясните слово, не называя запретные",
+        "id": "Jelaskan kata tanpa kata terlarang"
       }
     }
   ]
